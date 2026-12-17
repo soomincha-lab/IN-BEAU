@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IN — BEAU | Andrew Kidd</title>
+<meta name="description" content="IN — BEAU: a design research initiative and architectural philosophy by Andrew Kidd.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Inter:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#999999;text-decoration:none}a:hover{color:#ffa4e3}
+.nl{transition:color .2s ease;cursor:pointer}.nl:hover,.nl:focus-visible{color:#ffa4e3 !important}
+.kidd{background:none;border:0;padding:8px 0;cursor:pointer;transition:color .2s ease}.kidd:hover,.kidd:focus-visible{color:#ffa4e3 !important}
+@keyframes infoIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.info{animation:infoIn .35s ease-out both}
+.aw{transition:color .2s ease}.aw:hover,.aw:focus-visible{color:#ffa4e3 !important}
+@keyframes slideIn{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
+.slide{animation:slideIn .35s ease-out both}
+.sl{background:none;border:0;width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:#999999;cursor:pointer;transition:color .2s}.sl:hover:not(:disabled){color:#ffa4e3}.sl:disabled{opacity:.35;cursor:default}
+.scroll{scrollbar-width:thin;scrollbar-color:#dddddd transparent}
+</style>
+<style>
+html,body{margin:0;height:100%;background:#ffffff}
+body{display:flex;align-items:center;justify-content:center;overflow:hidden}
+#frame{position:relative;overflow:hidden}
+#stage{width:1440px;height:900px;transform-origin:0 0;position:absolute;top:0;left:0}
+[data-if]{display:contents}
+[hidden]{display:none !important}
+</style>
+</head>
+<body>
+<div id="frame"><div id="stage">
+<div style="width: 1440px; height: 900px; box-sizing: border-box; background: #ffffff; padding: 56px 64px 40px; display: flex; flex-direction: column; font-family: Inter, sans-serif">
+<div style="flex: 1; display: flex; gap: 56px; min-height: 0">
+  <div style="width: 500px; flex-shrink: 0; display: flex; flex-direction: column">
+    <h1 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 96px; line-height: 0.9; letter-spacing: -2px; white-space: nowrap; color: #ffa4e3">IN — BEAU</h1>
+    <div style="margin-top: 14px">
+      <button class="kidd" data-nav="kidd" aria-expanded="false" style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 28px; color: #999999">ANDREW KIDD</button>
+    </div>
+    <nav aria-label="Main" style="margin-top: 32px; display: flex; flex-direction: column; gap: 22px">
+      <a href="#work" class="nl" data-nav="work" style="display: flex; align-items: baseline; gap: 18px; color: #999999"><span style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 44px; width: 76px">01.</span><span style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 28px">SELECTED WORK</span></a>
+      <a href="#resume" class="nl" data-nav="resume" style="display: flex; align-items: baseline; gap: 18px; color: #999999"><span style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 44px; width: 76px">02.</span><span style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 28px">RESUME</span></a>
+      <a href="#cv" class="nl" data-nav="cv" style="display: flex; align-items: baseline; gap: 18px; color: #999999"><span style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 44px; width: 76px">03.</span><span style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 28px">CV</span></a>
+      <a href="#awards" class="nl" data-nav="awards" style="display: flex; align-items: baseline; gap: 18px; color: #999999"><span style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 44px; width: 76px">04.</span><span style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 28px">AWARDS</span></a>
+      <a href="#writing" class="nl" data-nav="writing" style="display: flex; align-items: baseline; gap: 18px; color: #999999"><span style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 44px; width: 76px">05.</span><span style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 28px">WRITING</span></a>
+      <a href="#about" class="nl" data-nav="about" style="display: flex; align-items: baseline; gap: 18px; color: #999999"><span style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 44px; width: 76px">06.</span><span style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 28px">ABOUT</span></a>
+    </nav>
+  </div>
+  <div data-if="infoOpen" hidden>
+  <div class="info" style="width: 756px; padding-top: 116px; display: flex; flex-direction: column; gap: 24px; font-size: 17px; line-height: 1.45; color: #999999">
+    <p style="margin: 0">Andrew Kidd is an emerging architectural designer from Northern Kentucky whose creative career began in 2019 as a graphic designer, airbrush artist, and digital marketer. As the founder of <b>Nxrth 471,</b> an independent clothing brand, he collaborated with various cult icons within the underground fashion and hip-hop communities.</p>
+    <p style="margin: 0"><b>Upon transitioning into architecture, Kidd carried this same passion for design into a new discipline,</b> attending Kent State University in 2021 and earning his Bachelor of Architecture in 2025 and Master of Architecture in 2026.</p>
+    <p style="margin: 0">He currently works with <b>Axi:Ome</b> in Cleveland, contributing to projects and proposals across various scales and typologies, including cultural, residential, and commercial architecture. His architectural interests center on the intentional integration of aesthetics and meaning as fundamental components of design, rather than incidental outcomes of it.</p>
+    <p style="margin: 0">Through his professional and independent work, Kidd seeks to contribute to an architectural culture in which <b>beauty is regarded as a vital consideration in both the built environment and broader disciplinary discourse.</b></p>
+  </div>
+  </div>
+  <div data-if="awardsOpen" hidden>
+  <div class="info" style="width: 756px; padding-top: 116px; display: flex; flex-direction: column; font-size: 17px; line-height: 1.45; color: #999999">
+    <div data-if="aw0" hidden>
+      <div class="slide" style="height: 520px; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+        <div style="display: flex; gap: 12px">
+          <img src="assets/award-4-1.jpg" alt="Kent State University sports centre: section drawing and illuminated tower model" style="display: block; width: 407px; height: 279px; object-fit: cover">
+          <img src="assets/award-4-2.jpg" alt="Kent State University waterfront project: site model and section" style="display: block; width: 335px; height: 279px; object-fit: cover">
+        </div>
+        <div style="display: flex; gap: 36px; flex-wrap: wrap">
+          <a class="aw" href="https://www.dezeen.com/schoolshows/sports-centre-spectators-participants-kent-state-university-schoolshows/" target="_blank" rel="noopener noreferrer" style="font-weight: 700; color: #999999; padding: 4px 0">Dezeen School Shows <span aria-hidden="true">↗</span></a>
+          <a class="aw" href="https://www.instagram.com/p/DgIjMQgl5js/?img_index=8" target="_blank" rel="noopener noreferrer" style="font-weight: 700; color: #999999; padding: 4px 0">CAED Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+        <p style="margin: 0">Sports centre that brings together spectators and participants is among projects<br>by Kent State University | Dezeen School Shows</p>
+      </div>
+    </div>
+    <div data-if="aw1" hidden>
+      <div class="slide" style="height: 520px; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+        <img src="assets/award-4-3.jpg" alt="Kent State Design Innovation article: Made at DI, Andrew Kidd Reimagines the Modern High-Rise" style="display: block; width: 756px; height: 430px; object-fit: cover; object-position: top">
+        <div><a class="aw" href="https://www.kent.edu/designinnovation/news/made-di-andrew-kidd-reimagines-modern-high-rise" target="_blank" rel="noopener noreferrer" style="font-weight: 700; color: #999999; padding: 4px 0">Kent State Design and Innovation Article <span aria-hidden="true">↗</span></a></div>
+        <p style="margin: 0">Made at DI: Andrew Kidd Reimagines the Modern High-Rise | Design Innovation</p>
+      </div>
+    </div>
+    <div data-if="aw2" hidden>
+      <div class="slide" style="height: 520px; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+        <div  style="width: 756px; height: 430px; background: #f2f2f2; display: flex; align-items: center; justify-content: center; color: #999999; font-size: 13px">X-Gallery image</div>
+        <p style="margin: 0; font-weight: 700; padding: 4px 0">CAED X-Gallery Summer 2025</p>
+        <p style="margin: 0">[CAPTION]</p>
+      </div>
+    </div>
+    <div style="margin-top: 20px; width: 754px; display: flex; align-items: center; justify-content: center; gap: 16px">
+      <button class="sl" data-aw="prev" aria-label="Previous"><svg aria-hidden="true" width="10" height="16" viewBox="0 0 10 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 1L2 8l6 7"></path></svg></button>
+      <span style="font-family: Archivo, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 1.5px; color: #999999"><span data-aw-label>01 / 03</span></span>
+      <button class="sl" data-aw="next" aria-label="Next"><svg aria-hidden="true" width="10" height="16" viewBox="0 0 10 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 1l6 7-6 7"></path></svg></button>
+    </div>
+  </div>
+  </div>
+  <div data-if="cvOpen" hidden>
+  <div class="info scroll" tabindex="0" aria-label="CV" style="width: 776px; box-sizing: border-box; padding: 116px 20px 32px 0; overflow-y: auto; display: flex; flex-direction: column; gap: 24px; font-size: 17px; line-height: 1.45; color: #999999">
+    <section style="display: flex; flex-direction: column; gap: 4px">
+      <h2 style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #999999">01. — EDUCATION</h2>
+      <p style="margin: 0">Master of Architecture (M.Arch.): Kent State University 2026</p>
+      <p style="margin: 0">Bachelor’s Degree in Architecture: Kent State University 2025</p>
+      <p style="margin: 0">Florence Study Abroad Program: Kent State University, Florence, Italy 2024</p>
+    </section>
+    <section style="display: flex; flex-direction: column; gap: 4px">
+      <h2 style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #999999">02. — PROFESSIONAL EXPERIENCE</h2>
+      <p style="margin: 0">Architectural Intern: Axi:Ome 2025–Present</p>
+      <p style="margin: 0">Architectural Intern: James Gonin Architects 2023</p>
+    </section>
+    <section style="display: flex; flex-direction: column; gap: 4px">
+      <h2 style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #999999">03. — ACADEMIC APPOINTMENTS</h2>
+      <p style="margin: 0">Teaching Assistant: Kent State University, CAED 2025–2026</p>
+      <p style="margin: 0">Administrative &amp; Editorial Assistant: Kent State University, CAED 2025–2026</p>
+      <p style="margin: 0">Editorial &amp; Research Assistant: Kent State University, CAED Spring 2025</p>
+      <p style="margin: 0">Teaching Assistant, Architecture Summer Camp: Kent State University, CAED Summer 2025</p>
+      <p style="margin: 0">Fabrication Manager, Art-Tech: Kent State University, College of the Arts 2023</p>
+    </section>
+    <section style="display: flex; flex-direction: column; gap: 4px">
+      <h2 style="margin: 0 0 4px; font-size: 17px; font-weight: 700; color: #999999">04. — PUBLICATIONS &amp; AWARDS</h2>
+      <p style="margin: 0">Dezeen School Shows: Dezeen 2026</p>
+      <p style="margin: 0">Design and Innovation Article Feature: Kent State University 2026</p>
+      <p style="margin: 0">X-Gallery, Selected Student Work: Kent State University, CAED<br>Fall 2021, Spring 2023, Spring 2024, Fall 2025, Spring 2026, Summer 2026</p>
+      <p style="margin: 0">Second Place, Entry Canopy Design Competition: Kent State University, CAED 2025</p>
+      <p style="margin: 0">Deans List: Kent State University 2023–2025</p>
+      <p style="margin: 0">Merit Scholarship: Kent State University 2021–2025</p>
+      <p style="margin: 0">Governor’s School For Entrepreneurs Candidate: Kentucky Governor’s Program 2020</p>
+    </section>
+  </div>
+  </div>
+  <div data-if="aboutOpen" hidden>
+  <div class="info scroll" tabindex="0" aria-label="About IN — BEAU" style="width: 776px; box-sizing: border-box; padding: 116px 20px 32px 0; overflow-y: auto; display: flex; flex-direction: column; gap: 24px; font-size: 17px; line-height: 1.45; color: #999999">
+    <p style="margin: 0">IN — BEAU is not an architectural practice or design studio, but rather an ongoing design research initiative and architectural philosophy concerned with the intentional pursuit of beauty.</p>
+    <p style="margin: 0">Within contemporary architectural practice and discourse, beauty, and the broader subject of aesthetics, are frequently approached with hesitation, indifference, or outright disregard. In a built environment increasingly shaped by corporate interests, economic efficiency, and transnational capital, beauty and meaning are often relegated to the status of incidental byproducts of design or dismissed as matters of individual subjectivity. IN — BEAU challenges this attitude by positioning beauty as a conscious design objective rather than an accidental consequence of architectural production.</p>
+    <p style="margin: 0"><b>IN — BEAU means Intentional Beauty.</b></p>
+    <div>
+      <p style="margin: 0">Intention can be defined as:</p>
+      <p style="margin: 0">01. <i>“The thing you aim to achieve or bring about.”</i></p>
+      <p style="margin: 0">02. <i>“The object for which a prayer, ritual, or act is offered.”</i></p>
+    </div>
+    <div>
+      <p style="margin: 0">Beauty can be defined as:</p>
+      <p style="margin: 0">01. <i>“A combination of qualities, such as shape, color, or form, that pleases the aesthetic senses, especially the sight.”</i></p>
+      <p style="margin: 0">02. <i>“A combination of qualities that pleases the intellect or moral sense.”</i></p>
+    </div>
+    <p style="margin: 0">Historically, the concept of beauty has been intimately associated with the metaphysical, the transcendental, and the spiritual. Its pursuit has served not only as a means of aesthetic expression but also as a means of communicating collective values, cultural identities, and ideas that extend beyond the immediate material and functional conditions of human existence.</p>
+    <p style="margin: 0">Through the intentional pursuit of beauty as a design methodology, IN — BEAU seeks to reconnect the built environment with the transcendental through a pluralistic approach. Rather than prescribing a singular aesthetic ideal or advocating for the revival of a particular architectural style, it embraces diverse conceptions of beauty informed by culture, context, belief, and value. It explores how these distinct aesthetic and philosophical traditions can coexist, intersect, and inform one another without sacrificing their individual identities in favor of a homogenized architectural language.</p>
+    <p style="margin: 0">Ultimately, IN — BEAU seeks to contribute to the de-secularization of the built environment, not through the imposition of a singular religious or ideological framework, but through the restoration of architecture's capacity to embody meaning beyond its material, functional, and economic obligations. It operates on the premise that beauty is not a superficial embellishment of architecture, but a legitimate and fundamental ambition of its creation.</p>
+  </div>
+  </div>
+</div>
+
+</div>
+</div></div>
+<script>
+(function(){
+  var PINK='#ffa4e3', GREY='#999999', active=null, aw=0;
+  function show(key,on){document.querySelectorAll('[data-if="'+key+'"]').forEach(function(el){el.hidden=!on;});}
+  function render(){
+    show('infoOpen',active==='kidd'); show('aboutOpen',active==='about'); show('cvOpen',active==='cv'); show('awardsOpen',active==='awards');
+    ['aw0','aw1','aw2'].forEach(function(k,i){show(k,aw===i);});
+    document.querySelectorAll('[data-nav]').forEach(function(el){el.style.color=(el.dataset.nav===active)?PINK:GREY;});
+    var kb=document.querySelector('button[data-nav="kidd"]'); if(kb) kb.setAttribute('aria-expanded',active==='kidd');
+    var p=document.querySelector('[data-aw="prev"]'), n=document.querySelector('[data-aw="next"]');
+    if(p) p.disabled=aw===0; if(n) n.disabled=aw===2;
+    var l=document.querySelector('[data-aw-label]'); if(l) l.textContent='0'+(aw+1)+' / 03';
+  }
+  document.addEventListener('click',function(e){
+    var nav=e.target.closest('[data-nav]');
+    if(nav){ e.preventDefault(); var k=nav.dataset.nav; active=(k==='kidd'&&active==='kidd')?null:k; render(); return; }
+    var b=e.target.closest('[data-aw]');
+    if(b){ aw=Math.max(0,Math.min(2,aw+(b.dataset.aw==='next'?1:-1))); render(); }
+  });
+  function fit(){
+    var st=document.getElementById('stage'); var s=Math.min(window.innerWidth/1440, window.innerHeight/900);
+    st.style.transform='scale('+s+')';
+    document.getElementById('frame').style.width=(1440*s)+'px'; document.getElementById('frame').style.height=(900*s)+'px';
+  }
+  window.addEventListener('resize',fit); fit(); render();
+})();
+</script>
+</body>
+</html>
