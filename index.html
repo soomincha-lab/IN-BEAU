@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>(function(){var q='(max-width: 899px), (orientation: portrait) and (max-width: 1199px)';function u(){document.documentElement.classList.toggle('m',matchMedia(q).matches);}u();addEventListener('resize',u);})();</script>
 <title>IN — BEAU · Andrew Kidd</title>
 <style>
 @font-face{font-family:"MYTUPI";src:url(assets/fonts/mytupi-bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
@@ -56,9 +57,40 @@ a{color:#999999;text-decoration:none}a:hover{color:#ffa4e3}
 .fsback{display:none}.wkfs .fsback{display:inline-flex;position:absolute;left:48px;bottom:30px}
 .scroll{scrollbar-width:thin;scrollbar-color:rgba(153, 153, 153, 0.4) transparent}
 
-html,body{margin:0;height:100%;background:#fff;overflow:hidden}
-#frame{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);overflow:hidden}
-#stage{width:1440px;height:900px;transform-origin:0 0}
+html,body{margin:0;background:#fff;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html:not(.m),html:not(.m) body{height:100%;overflow:hidden}
+html:not(.m) #frame{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);overflow:hidden}
+html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
+.m #stage > div{width:auto !important;height:auto !important;min-height:100vh;min-height:100svh;overflow:visible !important;padding:28px 20px 36px !important}
+.m #stage > div > div:first-child{flex-direction:column !important;gap:0 !important;flex:none !important}
+.m #stage > div > div:first-child > div:first-child{width:auto !important}
+.m #stage h1{font-size:clamp(44px,14vw,96px) !important;letter-spacing:-1px !important}
+.m #stage .kidd{font-size:22px !important}
+.m #stage nav{margin-top:22px !important;gap:14px !important}
+.m #stage nav a span:first-child{font-size:30px !important;width:54px !important}
+.m #stage nav a span:last-child{font-size:20px !important}
+.m #stage > div > div:first-child:has(.info) nav{display:none !important}
+.m #stage div.info{width:auto !important;padding-top:28px !important;height:auto !important;overflow:visible !important;padding-right:0 !important}
+.m #stage div.info p{max-width:none !important;font-size:16px}
+.m #stage div.info br{display:none}
+.m #stage .arr{display:none !important}
+.m #stage div.info:not([aria-label]) > div{width:auto !important;height:auto !important}
+.m #stage .slide{height:auto !important}
+.m #stage .slide img,.m #stage .slide [data-picture-slot]{width:100% !important;height:auto !important;aspect-ratio:736/419;object-fit:cover;align-self:stretch !important}
+.m #stage .slide img[src*="counter-shore"]{aspect-ratio:503/419}
+.m #stage img.info{position:static !important;width:100% !important;max-width:460px;height:auto !important;margin:24px auto 0}
+.m #stage .back{margin-top:12px}
+.m #stage .wkbox{width:auto !important;height:auto !important;position:relative}
+.m #stage .wkbox > .scroll{position:relative !important;zoom:var(--mz,1);margin:0 auto}
+.m #stage .grid{width:100% !important;height:calc(476px * var(--mz,1)) !important;grid-template-columns:repeat(3,1fr) !important;gap:16px 8px !important}
+.m #stage .th .sp,.m #stage .th .sp img{height:84px}.m #stage .th .sp img{width:65px}
+.m #stage .tbar{position:static !important;transform:none !important;margin:16px auto 0;width:max-content;max-width:100%}
+.m #stage .tb{min-width:38px;padding:0 6px}
+.m #stage .wkfs{position:fixed !important;inset:0;z-index:50;display:flex !important;flex-direction:column;justify-content:center;padding:0 0 40px !important}
+.m #stage .wkfs .wkbox{position:relative !important;left:auto;top:auto;transform:none !important}
+.m #stage .wkfs .wkbox > .scroll{zoom:var(--mzf,1)}
+.m #stage .wkfs .grid{height:calc(476px * var(--mzf,1)) !important}
+.m #stage .wkfs .fsback{left:20px;bottom:14px}
 </style>
 </head>
 <body>
@@ -133,8 +165,8 @@ html,body{margin:0;height:100%;background:#fff;overflow:hidden}
   </sc-if>
   <sc-if value="{{ infoOpen }}" hint-placeholder-val="{{ false }}">
   <div class="info" aria-label="Andrew Kidd" style="width: 736px; flex-shrink: 0; box-sizing: border-box; padding-top: 116px; display: flex; flex-direction: column; gap: 24px; font-size: 17px; line-height: 1.45; color: #999999">
-    <p style="margin: 0">Andrew Kidd is an emerging architectural designer from Northern Kentucky whose creative career began in 2019 as a graphic designer, airbrush artist, and digital marketer. As the founder of <b>Nxrth 471,</b><br>an independent clothing brand, he collaborated with various cult icons within the underground fashion and hip-hop communities.</p>
-    <p style="margin: 0"><b>Upon transitioning into architecture, Kidd carried this same passion for design<br>into a new discipline,</b> attending Kent State University in 2021 and earning his<br>Bachelor of Architecture in 2025 and Master of Architecture in 2026.</p>
+    <p style="margin: 0">Andrew Kidd is an emerging architectural designer from Northern Kentucky whose creative career began in 2019 as a graphic designer, airbrush artist, and digital marketer. As the founder of <b>Nxrth 471,</b><br> an independent clothing brand, he collaborated with various cult icons within the underground fashion and hip-hop communities.</p>
+    <p style="margin: 0"><b>Upon transitioning into architecture, Kidd carried this same passion for design<br> into a new discipline,</b> attending Kent State University in 2021 and earning his<br> Bachelor of Architecture in 2025 and Master of Architecture in 2026.</p>
     <p style="margin: 0; max-width: 380px">He currently works with <b>Axi:Ome</b> in Cleveland, contributing to projects and proposals across various scales and typologies, including cultural, residential, and commercial architecture. His architectural interests center on the intentional integration of aesthetics and meaning as fundamental components of design, rather than incidental outcomes of it.</p>
     <p style="margin: 0; max-width: 380px">Through his professional and independent work, Kidd seeks to contribute to an architectural culture in which <b>beauty is regarded as a vital consideration in both the built environment and broader disciplinary discourse.</b></p>
   </div>
@@ -151,7 +183,7 @@ html,body{margin:0;height:100%;background:#fff;overflow:hidden}
           <a class="aw lk" href="https://www.dezeen.com/schoolshows/sports-centre-spectators-participants-kent-state-university-schoolshows/" target="_blank" rel="noopener noreferrer" style="font-weight: 700; color: #999999">Dezeen School Shows<svg class="li" aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" style="margin-left: 4px; vertical-align: -1px"><polygon points="1,6 15,1 10,15" fill="currentColor"></polygon></svg></a>
           <a class="aw lk" href="https://www.instagram.com/p/DgIjMQgl5js/?img_index=8" target="_blank" rel="noopener noreferrer" style="font-weight: 700; color: #999999">Dezeen Awards on CAED Instagram<svg class="li" aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" style="margin-left: 4px; vertical-align: -1px"><polygon points="1,6 15,1 10,15" fill="currentColor"></polygon></svg></a>
         </div>
-        <p style="margin: 6px 0 0">Sports centre that brings together spectators and participants is among projects<br>by Kent State University | Dezeen School Shows</p>
+        <p style="margin: 6px 0 0">Sports centre that brings together spectators and participants is among projects<br> by Kent State University | Dezeen School Shows</p>
       </div>
     </sc-if>
     <sc-if value="{{ aw1 }}" hint-placeholder-val="{{ false }}">
@@ -230,7 +262,7 @@ html,body{margin:0;height:100%;background:#fff;overflow:hidden}
     </div>
     <div>
       <p style="margin: 0"><i>Beauty</i> can be defined as:</p>
-      <p style="margin: 0; padding-left: 35.5px; text-indent: -35.5px"><b style="display: inline-block; width: 30px; text-indent: 0">01.</b>“A combination of qualities, such as shape, color, or form,<br>that pleases the aesthetic senses, especially the sight.”</p>
+      <p style="margin: 0; padding-left: 35.5px; text-indent: -35.5px"><b style="display: inline-block; width: 30px; text-indent: 0">01.</b>“A combination of qualities, such as shape, color, or form,<br> that pleases the aesthetic senses, especially the sight.”</p>
       <p style="margin: 0; padding-left: 35.5px; text-indent: -35.5px"><b style="display: inline-block; width: 30px; text-indent: 0">02.</b>“A combination of qualities that pleases the intellect or moral sense.”</p>
     </div>
     <p style="margin: 0">Historically, the concept of beauty has been intimately associated with the metaphysical, the transcendental, and the spiritual. Its pursuit has served not only as a means of aesthetic expression but also as a means of communicating collective values, cultural identities, and ideas that extend beyond the immediate material and functional conditions of human existence.</p>
@@ -346,7 +378,13 @@ class Component extends DCLogic {
 }
 
 __dcMount(document.getElementById('stage'), Component);
-(function(){function fit(){var s=Math.min(innerWidth/1440,innerHeight/900);document.getElementById('stage').style.transform='scale('+s+')';var f=document.getElementById('frame');f.style.width=1440*s+'px';f.style.height=900*s+'px';}addEventListener('resize',fit);fit();})();
+(function(){var mq=matchMedia('(max-width: 899px), (orientation: portrait) and (max-width: 1199px)');
+function fit(){var st=document.getElementById('stage'),f=document.getElementById('frame'),r=document.documentElement.style;
+ if(mq.matches){st.style.transform='';f.style.width='';f.style.height='';
+  r.setProperty('--mz',Math.max(.3,Math.min(1,(innerWidth-40)/736,(innerHeight-110)/476)).toFixed(4));
+  r.setProperty('--mzf',Math.min((innerWidth-16)/736,(innerHeight-150)/476).toFixed(4));return;}
+ var s=Math.min(innerWidth/1440,innerHeight/900);st.style.transform='scale('+s+')';f.style.width=1440*s+'px';f.style.height=900*s+'px';}
+addEventListener('resize',fit);addEventListener('orientationchange',fit);fit();})();
 </script>
 </body>
 </html>
