@@ -59,9 +59,10 @@ a{color:#999999;text-decoration:none}a:hover{color:#ffa4e3}
 
 html,body{margin:0;background:#fff;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html:not(.m),html:not(.m) body{height:100%;overflow:hidden}
-html:not(.m) #frame{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);overflow:hidden}
+html:not(.m) #frame{position:absolute;left:0;top:50%;transform:translateY(-50%);overflow:hidden}
+html:not(.m) #stage .wkfs .fsback{left:var(--pl,48px)}
 html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
-.m #stage > div{width:auto !important;height:auto !important;min-height:100vh;min-height:100svh;overflow:visible !important;padding:28px 20px 36px !important}
+.m #stage > div{width:auto !important;height:auto !important;min-height:100vh;min-height:100svh;overflow:visible !important;padding:28px 20px 36px 48px !important}
 .m #stage > div > div:first-child{flex-direction:column !important;gap:0 !important;flex:none !important}
 .m #stage > div > div:first-child > div:first-child{width:auto !important}
 .m #stage h1{font-size:max(36px,min(14vw,13vh,96px)) !important;letter-spacing:-1px !important}
@@ -90,7 +91,7 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
 .m #stage .wkfs .wkbox{position:relative !important;left:auto;top:auto;transform:none !important}
 .m #stage .wkfs .wkbox > .scroll{zoom:var(--mzf,1)}
 .m #stage .wkfs .grid{height:calc(476px * var(--mzf,1)) !important}
-.m #stage .wkfs .fsback{left:20px;bottom:14px}
+.m #stage .wkfs .fsback{left:48px;bottom:14px}
 </style>
 </head>
 <body>
@@ -381,9 +382,10 @@ __dcMount(document.getElementById('stage'), Component);
 (function(){var mq=matchMedia('(max-width: 899px), (orientation: portrait) and (max-width: 1199px)');
 function fit(){var st=document.getElementById('stage'),f=document.getElementById('frame'),r=document.documentElement.style;
  if(mq.matches){st.style.transform='';f.style.width='';f.style.height='';
-  r.setProperty('--mz',Math.max(.3,Math.min(1,(innerWidth-40)/736,(innerHeight-110)/476)).toFixed(4));
+  st.firstElementChild.style.paddingLeft='';
+  r.setProperty('--mz',Math.max(.3,Math.min(1,(innerWidth-68)/736,(innerHeight-110)/476)).toFixed(4));
   r.setProperty('--mzf',Math.min((innerWidth-16)/736,(innerHeight-150)/476).toFixed(4));return;}
- var s=Math.min(innerWidth/1440,innerHeight/900);st.style.transform='scale('+s+')';f.style.width=1440*s+'px';f.style.height=900*s+'px';}
+ var s=Math.min(innerWidth/1440,innerHeight/900),pl=48/s;st.style.transform='scale('+s+')';st.firstElementChild.style.paddingLeft=pl+'px';r.setProperty('--pl',pl+'px');f.style.width=1440*s+'px';f.style.height=900*s+'px';}
 addEventListener('resize',fit);addEventListener('orientationchange',fit);fit();})();
 </script>
 </body>
