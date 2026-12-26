@@ -55,7 +55,7 @@ a{color:#999999;text-decoration:none}a:hover{color:#ffa4e3}
 .th:hover .sp,.th:focus-visible .sp{outline-color:#ffa4e3}.th:hover{color:#ffa4e3}.th.cur .sp{outline-color:#999999}
 .wkback{position:absolute;left:48px;bottom:30px}
 .scr2{flex:1;width:auto !important;margin-right:-30px;padding-right:0 !important}.scr2>*{max-width:736px}
-.scroll{scrollbar-width:thin;scrollbar-color:rgba(153, 153, 153, 0.4) transparent}
+.scroll::-webkit-scrollbar{width:6px;height:6px}.scroll::-webkit-scrollbar-track{background:transparent}.scroll::-webkit-scrollbar-thumb{background:rgba(153,153,153,.45);border-radius:3px}.scroll::-webkit-scrollbar-thumb:hover{background:#999999}@supports (-moz-appearance:none){.scroll{scrollbar-width:thin;scrollbar-color:rgba(153,153,153,.45) transparent}}
 
 html,body{margin:0;background:#fff;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html:not(.m),html:not(.m) body{height:100%;overflow:hidden}
@@ -63,6 +63,7 @@ html:not(.m) #frame{position:absolute;left:0;top:50%;transform:translateY(-50%)}
 html:not(.m) #stage .wkfs{left:0;top:calc(var(--oy,0px) * -1);width:var(--ow,1440px);height:var(--oh,900px);right:auto;bottom:auto}
 html:not(.m) #stage .wkbox{left:calc((var(--ow,1440px) - 1214px) / 2);top:calc(var(--oy,0px) + 22px)}
 html:not(.m) #stage .wkback{left:var(--pl,48px)}
+html:not(.m) #stage > div{overflow:visible !important}
 html:not(.m) #stage .scr2{margin-right:calc(-30px - (var(--ow,1440px) - 1440px)) !important}
 html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
 .m #stage > div{width:auto !important;height:auto !important;min-height:100vh;min-height:100svh;overflow:visible !important;padding:28px 20px 36px 48px !important}
