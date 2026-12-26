@@ -82,6 +82,7 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
 .m #stage .slide{height:auto !important}
 .m #stage .slide img,.m #stage .slide [data-picture-slot]{width:100% !important;height:auto !important;aspect-ratio:736/419;object-fit:cover;align-self:stretch !important}
 .m #stage .slide img[src*="counter-shore"]{aspect-ratio:503/419}
+.m #stage [aria-label="Andrew Kidd"] img{width:100% !important;max-width:420px;height:auto !important;aspect-ratio:420/262}
 .m #stage img.info{position:static !important;width:100% !important;max-width:460px;height:auto !important;margin:24px auto 0}
 .m #stage .back{margin-top:12px}
 .m #stage .wkfs{position:fixed !important;inset:0;z-index:50;display:flex !important;flex-direction:column;justify-content:center;align-items:center;padding:0 0 56px !important}
@@ -163,11 +164,12 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
   </div>
   </sc-if>
   <sc-if value="{{ infoOpen }}" hint-placeholder-val="{{ false }}">
-  <div class="info" aria-label="Andrew Kidd" style="width: 736px; flex-shrink: 0; box-sizing: border-box; padding-top: 116px; display: flex; flex-direction: column; gap: 24px; font-size: 17px; line-height: 1.45; color: #999999">
+  <div class="info scroll scr2" tabindex="0" aria-label="Andrew Kidd" style="width: 736px; flex-shrink: 0; box-sizing: border-box; padding-top: 116px; padding-bottom: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 20px; font-size: 17px; line-height: 1.45; color: #999999">
+    <img src="assets/andrew-kidd-color.jpg" alt="Andrew Kidd" style="display: block; width: 420px; height: 262px; object-fit: cover; flex-shrink: 0">
     <p style="margin: 0">Andrew Kidd is an emerging architectural designer from Northern Kentucky whose creative career began in 2019 as a graphic designer, airbrush artist, and digital marketer. As the founder of <b>Nxrth 471,</b><br> an independent clothing brand, he collaborated with various cult icons within the underground fashion and hip-hop communities.</p>
     <p style="margin: 0"><b>Upon transitioning into architecture, Kidd carried this same passion for design<br> into a new discipline,</b> attending Kent State University in 2021 and earning his<br> Bachelor of Architecture in 2025 and Master of Architecture in 2026.</p>
-    <p style="margin: 0; max-width: 380px">He currently works with <b>Axi:Ome</b> in Cleveland, contributing to projects and proposals across various scales and typologies, including cultural, residential, and commercial architecture. His architectural interests center on the intentional integration of aesthetics and meaning as fundamental components of design, rather than incidental outcomes of it.</p>
-    <p style="margin: 0; max-width: 380px">Through his professional and independent work, Kidd seeks to contribute to an architectural culture in which <b>beauty is regarded as a vital consideration in both the built environment and broader disciplinary discourse.</b></p>
+    <p style="margin: 0">He currently works with <b>Axi:Ome</b> in Cleveland, contributing to projects and proposals across various scales and typologies, including cultural, residential, and commercial architecture. His architectural interests center on the intentional integration of aesthetics and meaning as fundamental components of design, rather than incidental outcomes of it.</p>
+    <p style="margin: 0">Through his professional and independent work, Kidd seeks to contribute to an architectural culture in which <b>beauty is regarded as a vital consideration in both the built environment and broader disciplinary discourse.</b></p>
   </div>
   </sc-if>
   <sc-if value="{{ awardsOpen }}" hint-placeholder-val="{{ false }}">
@@ -271,9 +273,6 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
   </sc-if>
 </div>
 
-<sc-if value="{{ infoOpen }}" hint-placeholder-val="{{ false }}">
-<img class="info" src="assets/andrew-kidd.png" alt="Andrew Kidd" style="position: absolute; right: -40px; bottom: 0; display: block; width: 525px; height: 680px">
-</sc-if>
 
 </div>
 </div></div>
