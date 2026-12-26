@@ -20,47 +20,50 @@ a{color:#999999;text-decoration:none}a:hover{color:#ffa4e3}
 .aw{transition:color .2s ease}.aw:hover,.aw:focus-visible{color:#ffa4e3 !important}
 @keyframes slideIn{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
 .slide{animation:slideIn .35s ease-out both}
-.arr{background:none;border:0;padding:0;width:22px;height:64px;display:flex;color:#999999;cursor:pointer;transition:color .2s}.arr:hover:not(:disabled){color:#ffa4e3}.arr:disabled{color:rgba(153,153,153,.35);cursor:default}
+.arr{background:none;border:0;padding:0;width:22px;height:64px;display:flex;color:#999999;cursor:pointer;transition:color .2s}.arr:hover:not(:disabled){color:rgba(153,153,153,.35)}.arr:disabled{color:rgba(153,153,153,.35);cursor:default}
 .dot{background:none;border:0;width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:#999999;cursor:pointer;transition:color .2s}.dot:hover{color:#ffa4e3}
 .back{background:none;border:0;padding:10px 0;display:inline-flex;align-items:center;gap:10px;font-family:MYTUPI,sans-serif;font-weight:700;font-size:20px;color:#999999;cursor:pointer;transition:color .2s}.back:hover,.back:focus-visible{color:#ffa4e3}
-.book{transition:transform .9s cubic-bezier(.45,.05,.25,1)}
-.pg{position:absolute;top:0;width:368px;height:476px;display:block;object-fit:cover;background:#fff}
-.plate{position:absolute;top:0;width:368px;height:476px;box-shadow:0 6px 22px rgba(0,0,0,.15),0 1px 4px rgba(0,0,0,.08);transition:opacity .35s ease;pointer-events:none}
-.plate.l{left:0;clip-path:inset(-40px 0 -40px -40px)}
-.plate.r{left:368px;clip-path:inset(-40px -40px -40px 0)}
-@keyframes lift{0%{box-shadow:0 0 0 rgba(0,0,0,0)}50%{box-shadow:0 8px 26px rgba(0,0,0,.16)}100%{box-shadow:0 0 0 rgba(0,0,0,0)}}
+.wkfs{position:absolute;inset:0;z-index:20;background:#fff}
+.wkbox{position:absolute;left:113px;top:22px;width:1214px;height:785px}
+.book{transition:transform 1s cubic-bezier(.645,.045,.355,1);will-change:transform}
+.pg{position:absolute;top:0;width:607px;height:785px;display:block;object-fit:cover;background:#fff;transform:translateZ(0)}
+.plate{position:absolute;top:0;width:607px;height:785px;box-shadow:0 8px 30px rgba(0,0,0,.14),0 1px 5px rgba(0,0,0,.07);transition:opacity .4s ease;pointer-events:none}
+.plate.l{left:0;clip-path:inset(-50px 0 -50px -50px)}
+.plate.r{left:607px;clip-path:inset(-50px -50px -50px 0)}
 @keyframes flipN{from{transform:rotateY(0deg)}to{transform:rotateY(-180deg)}}
 @keyframes flipP{from{transform:rotateY(0deg)}to{transform:rotateY(180deg)}}
-@keyframes shadeF{0%{opacity:0}50%{opacity:.22}100%{opacity:0}}
-@keyframes shadeB{0%{opacity:0}50%{opacity:.22}100%{opacity:0}}
-.leaf{position:absolute;top:0;width:368px;height:476px;transform-style:preserve-3d}
-.leafN{left:368px;transform-origin:left center;animation:flipN .9s cubic-bezier(.45,.05,.25,1) both}
-.leafP{left:0;transform-origin:right center;animation:flipP .9s cubic-bezier(.45,.05,.25,1) both}
-.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;background:#fff;animation:lift .9s cubic-bezier(.45,.05,.25,1) both}
+@keyframes shade{0%{opacity:0}50%{opacity:.18}100%{opacity:0}}
+.leaf{position:absolute;top:0;width:607px;height:785px;transform-style:preserve-3d;will-change:transform}
+.leafN{left:607px;transform-origin:left center;animation:flipN 1s cubic-bezier(.645,.045,.355,1) both}
+.leafP{left:0;transform-origin:right center;animation:flipP 1s cubic-bezier(.645,.045,.355,1) both}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;background:#fff}
 .face img{width:100%;height:100%;display:block;object-fit:cover}
 .face.bk{transform:rotateY(180deg)}
-.shF{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,.15));animation:shadeF .9s ease both;pointer-events:none}
-.shB{position:absolute;inset:0;background:linear-gradient(270deg,rgba(0,0,0,.55),rgba(0,0,0,.15));animation:shadeB .9s ease both;pointer-events:none}
-.tbar{position:absolute;left:50%;top:504px;transform:translateX(-50%);display:flex;align-items:center;height:40px;padding:0 4px;background:#f7f7f7;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.shF,.shB{position:absolute;inset:0;animation:shade 1s cubic-bezier(.645,.045,.355,1) both;pointer-events:none;will-change:opacity}
+.shF{background:linear-gradient(90deg,rgba(0,0,0,.5),rgba(0,0,0,.1))}
+.shB{background:linear-gradient(270deg,rgba(0,0,0,.5),rgba(0,0,0,.1))}
+.wkfs .arr{width:30px;height:88px}
+.tbar{position:absolute;left:50%;top:809px;transform:translateX(-50%) scale(1.1);transform-origin:top center;display:flex;align-items:center;height:40px;padding:0 4px;background:#f7f7f7;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
 .tb{background:none;border:0;height:40px;min-width:42px;padding:0 9px;display:flex;align-items:center;justify-content:center;color:#999999;cursor:pointer;transition:color .2s,background .2s;border-radius:6px}.tb:hover:not(:disabled),.tb:focus-visible{color:#ffa4e3}.tb:disabled{color:rgba(153,153,153,.35);cursor:default}.tb.on{background:#ececec}
 .tsep{width:1px;height:22px;background:#e2e2e2;margin:0 4px}
 .pgn{font-family:'Neue Haas Grotesk Display Pro',sans-serif;font-size:16px;min-width:68px;background:#efefef}
 .pgin{width:56px;height:28px;border:1px solid #d8d8d8;border-radius:4px;text-align:center;font-family:'Neue Haas Grotesk Display Pro',sans-serif;font-size:16px;color:#999999;outline:none;margin:0 6px}.pgin:focus{border-color:#ffa4e3}
-.grid{position:absolute;left:0;top:0;width:736px;height:476px;background:#fff;overflow-y:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:22px 16px;padding:4px 2px 12px;box-sizing:border-box;align-content:start}
+.grid{position:absolute;left:0;top:0;width:1214px;height:785px;background:#fff;overflow-y:auto;display:grid;grid-template-columns:repeat(6,1fr);gap:26px 18px;padding:6px 4px 16px;box-sizing:border-box;align-content:start}
 .th{background:none;border:0;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;color:#999999;font-family:'Neue Haas Grotesk Display Pro',sans-serif;font-size:13px}
-.th .sp{display:flex;height:108px;box-shadow:0 2px 8px rgba(0,0,0,.12);outline:2px solid transparent;outline-offset:3px;transition:outline-color .2s}
-.th .sp img{height:108px;width:83px;display:block;object-fit:cover}
+.th .sp{display:flex;box-shadow:0 2px 8px rgba(0,0,0,.12);outline:2px solid transparent;outline-offset:3px;transition:outline-color .2s}
+.th .sp i{display:block;width:80px;height:104px;background-image:url(assets/work/sprite.jpg);background-size:800px 936px}
 .th:hover .sp,.th:focus-visible .sp{outline-color:#ffa4e3}.th:hover{color:#ffa4e3}.th.cur .sp{outline-color:#999999}
-.wkfs{position:absolute;inset:0;z-index:20;background:#fff;padding:0 !important;width:auto !important;display:block !important}
-.wkfs .wkbox{position:absolute !important;left:50%;top:22px;transform:translateX(-50%) scale(1.65);transform-origin:top center}
-.wkfs .tbar{top:488.8px;transform:translateX(-50%) scale(.76);transform-origin:top center}
-.fsback{display:none}.wkfs .fsback{display:inline-flex;position:absolute;left:48px;bottom:30px}
+.wkback{position:absolute;left:48px;bottom:30px}
+.scr2{flex:1;width:auto !important;margin-right:-30px;padding-right:0 !important}.scr2>*{max-width:736px}
 .scroll{scrollbar-width:thin;scrollbar-color:rgba(153, 153, 153, 0.4) transparent}
 
 html,body{margin:0;background:#fff;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html:not(.m),html:not(.m) body{height:100%;overflow:hidden}
-html:not(.m) #frame{position:absolute;left:0;top:50%;transform:translateY(-50%);overflow:hidden}
-html:not(.m) #stage .wkfs .fsback{left:var(--pl,48px)}
+html:not(.m) #frame{position:absolute;left:0;top:50%;transform:translateY(-50%)}
+html:not(.m) #stage .wkfs{left:0;top:calc(var(--oy,0px) * -1);width:var(--ow,1440px);height:var(--oh,900px);right:auto;bottom:auto}
+html:not(.m) #stage .wkbox{left:calc((var(--ow,1440px) - 1214px) / 2);top:calc(var(--oy,0px) + 22px)}
+html:not(.m) #stage .wkback{left:var(--pl,48px)}
+html:not(.m) #stage .scr2{margin-right:calc(-30px - (var(--ow,1440px) - 1440px)) !important}
 html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
 .m #stage > div{width:auto !important;height:auto !important;min-height:100vh;min-height:100svh;overflow:visible !important;padding:28px 20px 36px 48px !important}
 .m #stage > div > div:first-child{flex-direction:column !important;gap:0 !important;flex:none !important}
@@ -81,17 +84,14 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
 .m #stage .slide img[src*="counter-shore"]{aspect-ratio:503/419}
 .m #stage img.info{position:static !important;width:100% !important;max-width:460px;height:auto !important;margin:24px auto 0}
 .m #stage .back{margin-top:12px}
-.m #stage .wkbox{width:auto !important;height:auto !important;position:relative}
-.m #stage .wkbox > .scroll{position:relative !important;zoom:var(--mz,1);margin:0 auto}
-.m #stage .grid{width:100% !important;height:calc(476px * var(--mz,1)) !important;grid-template-columns:repeat(3,1fr) !important;gap:16px 8px !important}
-.m #stage .th .sp,.m #stage .th .sp img{height:84px}.m #stage .th .sp img{width:65px}
+.m #stage .wkfs{position:fixed !important;inset:0;z-index:50;display:flex !important;flex-direction:column;justify-content:center;align-items:center;padding:0 0 56px !important}
+.m #stage .wkbox{position:relative !important;left:auto !important;top:auto !important;width:calc(1214px * var(--mzf,1)) !important;height:auto !important}
+.m #stage .wkbox > .scroll{position:relative !important;zoom:var(--mzf,1)}
+.m #stage .grid{width:100% !important;height:calc(785px * var(--mzf,1)) !important;grid-template-columns:repeat(3,1fr) !important;gap:16px 8px !important}
 .m #stage .tbar{position:static !important;transform:none !important;margin:16px auto 0;width:max-content;max-width:100%}
 .m #stage .tb{min-width:38px;padding:0 6px}
-.m #stage .wkfs{position:fixed !important;inset:0;z-index:50;display:flex !important;flex-direction:column;justify-content:center;padding:0 0 40px !important}
-.m #stage .wkfs .wkbox{position:relative !important;left:auto;top:auto;transform:none !important}
-.m #stage .wkfs .wkbox > .scroll{zoom:var(--mzf,1)}
-.m #stage .wkfs .grid{height:calc(476px * var(--mzf,1)) !important}
-.m #stage .wkfs .fsback{left:48px;bottom:14px}
+.m #stage .wkback{left:48px;bottom:14px;margin:0}
+.m #stage .scr2{margin-right:0 !important}
 </style>
 </head>
 <body>
@@ -113,37 +113,36 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
     </nav>
   </div>
   <sc-if value="{{ workOpen }}" hint-placeholder-val="{{ false }}">
-  <div class="info{{ wkFsC }}" data-wk aria-label="Selected work" style="width: 736px; padding-top: 116px; display: flex; flex-direction: column">
-    <button class="back fsback" data-dc-onclick="{{ wkFsOff }}" aria-label="Exit full screen"><svg aria-hidden="true" width="14" height="16" viewBox="0 0 14 16"><polygon points="14,0 0,8 14,16" fill="currentColor"></polygon></svg>BACK</button>
-    <div class="wkbox" style="position: relative; width: 736px; height: 544px; --fs: {{ wkFs }}">
-    <button class="arr" data-dc-onclick="{{ wkPrev }}" disabled="{{ wkFirst }}" aria-label="Previous page" style="position: absolute; left: -52px; top: 206px"><svg aria-hidden="true" width="22" height="64" viewBox="0 0 22 64"><polygon points="22,0 0,32 22,64" fill="currentColor"></polygon></svg></button>
-    <button class="arr" data-dc-onclick="{{ wkNext }}" disabled="{{ wkLast }}" aria-label="Next page" style="position: absolute; right: -52px; top: 206px"><svg aria-hidden="true" width="22" height="64" viewBox="0 0 22 64"><polygon points="0,0 22,32 0,64" fill="currentColor"></polygon></svg></button>
-    <div class="scroll" style="position: absolute; left: 0; top: 0; width: 736px; height: 476px; overflow: {{ wkOv }}">
+  <div class="info wkfs" data-wk aria-label="Selected work">
+    <div class="wkbox">
+    <button class="arr" data-dc-onclick="{{ wkPrev }}" disabled="{{ wkFirst }}" aria-label="Previous page" style="position: absolute; left: -65px; top: 348px"><svg aria-hidden="true" width="30" height="88" viewBox="0 0 30 88"><polygon points="30,0 0,44 30,88" fill="currentColor"></polygon></svg></button>
+    <button class="arr" data-dc-onclick="{{ wkNext }}" disabled="{{ wkLast }}" aria-label="Next page" style="position: absolute; right: -65px; top: 348px"><svg aria-hidden="true" width="30" height="88" viewBox="0 0 30 88"><polygon points="0,0 30,44 0,88" fill="currentColor"></polygon></svg></button>
+    <div class="scroll" style="position: absolute; left: 0; top: 0; width: 1214px; height: 785px; overflow: {{ wkOv }}">
     <div style="position: relative; width: {{ wkZW }}px; height: {{ wkZH }}px">
-    <div class="wk" style="position: absolute; left: 0; top: 0; width: 736px; height: 476px; perspective: 1700px; transform: scale({{ wkZ }}); transform-origin: 0 0">
+    <div class="wk" style="position: absolute; left: 0; top: 0; width: 1214px; height: 785px; perspective: 2800px; transform: scale({{ wkZ }}); transform-origin: 0 0">
     <div class="book" style="position: absolute; inset: 0; transform: translateX({{ wkShift }}px); transform-style: preserve-3d">
       <div class="plate l" aria-hidden="true" style="opacity: {{ wkPlLo }}"></div>
       <div class="plate r" aria-hidden="true" style="opacity: {{ wkPlRo }}"></div>
-      <img class="pg" data-dc-src="{{ wkUL }}" alt="" style="left: 0px; visibility: {{ wkULv }}">
-      <img class="pg" data-dc-src="{{ wkUR }}" alt="" style="left: 368px; visibility: {{ wkURv }}">
+      <img class="pg" data-dc-src="{{ wkUL }}" alt="" decoding="sync" style="left: 0px; visibility: {{ wkULv }}">
+      <img class="pg" data-dc-src="{{ wkUR }}" alt="" decoding="sync" style="left: 607px; visibility: {{ wkURv }}">
       <sc-if value="{{ wkFlipN }}" hint-placeholder-val="{{ false }}">
       <div class="leaf leafN" aria-hidden="true">
-        <div class="face" style="visibility: {{ wkLFv }}"><img data-dc-src="{{ wkLF }}" alt=""><div class="shF"></div></div>
-        <div class="face bk" style="visibility: {{ wkLBv }}"><img data-dc-src="{{ wkLB }}" alt=""><div class="shB"></div></div>
+        <div class="face" style="visibility: {{ wkLFv }}"><img data-dc-src="{{ wkLF }}" alt="" decoding="sync"><div class="shF"></div></div>
+        <div class="face bk" style="visibility: {{ wkLBv }}"><img data-dc-src="{{ wkLB }}" alt="" decoding="sync"><div class="shB"></div></div>
       </div>
       </sc-if>
       <sc-if value="{{ wkFlipP }}" hint-placeholder-val="{{ false }}">
       <div class="leaf leafP" aria-hidden="true">
-        <div class="face" style="visibility: {{ wkLFv }}"><img data-dc-src="{{ wkLF }}" alt=""><div class="shB"></div></div>
-        <div class="face bk" style="visibility: {{ wkLBv }}"><img data-dc-src="{{ wkLB }}" alt=""><div class="shF"></div></div>
+        <div class="face" style="visibility: {{ wkLFv }}"><img data-dc-src="{{ wkLF }}" alt="" decoding="sync"><div class="shB"></div></div>
+        <div class="face bk" style="visibility: {{ wkLBv }}"><img data-dc-src="{{ wkLB }}" alt="" decoding="sync"><div class="shF"></div></div>
       </div>
       </sc-if>
     </div>
-  </div>
+    </div>
     </div>
     </div>
     <sc-if value="{{ wkGrid }}" hint-placeholder-val="{{ false }}">
-    <div class="grid scroll" aria-label="All pages"><button class="th{{ wkC0 }}" data-dc-onclick="{{ wkG0 }}" aria-label="Go to page 1"><span class="sp"><img src="assets/work/s01S.jpg" alt="" loading="lazy"></span><span>1</span></button><button class="th{{ wkC1 }}" data-dc-onclick="{{ wkG1 }}" aria-label="Go to page 2"><span class="sp"><img src="assets/work/s02L.jpg" alt="" loading="lazy"><img src="assets/work/s02R.jpg" alt="" loading="lazy"></span><span>2</span></button><button class="th{{ wkC2 }}" data-dc-onclick="{{ wkG2 }}" aria-label="Go to page 3"><span class="sp"><img src="assets/work/s03L.jpg" alt="" loading="lazy"><img src="assets/work/s03R.jpg" alt="" loading="lazy"></span><span>3</span></button><button class="th{{ wkC3 }}" data-dc-onclick="{{ wkG3 }}" aria-label="Go to page 4"><span class="sp"><img src="assets/work/s04L.jpg" alt="" loading="lazy"><img src="assets/work/s04R.jpg" alt="" loading="lazy"></span><span>4</span></button><button class="th{{ wkC4 }}" data-dc-onclick="{{ wkG4 }}" aria-label="Go to page 5"><span class="sp"><img src="assets/work/s05L.jpg" alt="" loading="lazy"><img src="assets/work/s05R.jpg" alt="" loading="lazy"></span><span>5</span></button><button class="th{{ wkC5 }}" data-dc-onclick="{{ wkG5 }}" aria-label="Go to page 6"><span class="sp"><img src="assets/work/s06L.jpg" alt="" loading="lazy"><img src="assets/work/s06R.jpg" alt="" loading="lazy"></span><span>6</span></button><button class="th{{ wkC6 }}" data-dc-onclick="{{ wkG6 }}" aria-label="Go to page 7"><span class="sp"><img src="assets/work/s07L.jpg" alt="" loading="lazy"><img src="assets/work/s07R.jpg" alt="" loading="lazy"></span><span>7</span></button><button class="th{{ wkC7 }}" data-dc-onclick="{{ wkG7 }}" aria-label="Go to page 8"><span class="sp"><img src="assets/work/s08L.jpg" alt="" loading="lazy"><img src="assets/work/s08R.jpg" alt="" loading="lazy"></span><span>8</span></button><button class="th{{ wkC8 }}" data-dc-onclick="{{ wkG8 }}" aria-label="Go to page 9"><span class="sp"><img src="assets/work/s09L.jpg" alt="" loading="lazy"><img src="assets/work/s09R.jpg" alt="" loading="lazy"></span><span>9</span></button><button class="th{{ wkC9 }}" data-dc-onclick="{{ wkG9 }}" aria-label="Go to page 10"><span class="sp"><img src="assets/work/s10L.jpg" alt="" loading="lazy"><img src="assets/work/s10R.jpg" alt="" loading="lazy"></span><span>10</span></button><button class="th{{ wkC10 }}" data-dc-onclick="{{ wkG10 }}" aria-label="Go to page 11"><span class="sp"><img src="assets/work/s11L.jpg" alt="" loading="lazy"><img src="assets/work/s11R.jpg" alt="" loading="lazy"></span><span>11</span></button><button class="th{{ wkC11 }}" data-dc-onclick="{{ wkG11 }}" aria-label="Go to page 12"><span class="sp"><img src="assets/work/s12L.jpg" alt="" loading="lazy"><img src="assets/work/s12R.jpg" alt="" loading="lazy"></span><span>12</span></button><button class="th{{ wkC12 }}" data-dc-onclick="{{ wkG12 }}" aria-label="Go to page 13"><span class="sp"><img src="assets/work/s13L.jpg" alt="" loading="lazy"><img src="assets/work/s13R.jpg" alt="" loading="lazy"></span><span>13</span></button><button class="th{{ wkC13 }}" data-dc-onclick="{{ wkG13 }}" aria-label="Go to page 14"><span class="sp"><img src="assets/work/s14L.jpg" alt="" loading="lazy"><img src="assets/work/s14R.jpg" alt="" loading="lazy"></span><span>14</span></button><button class="th{{ wkC14 }}" data-dc-onclick="{{ wkG14 }}" aria-label="Go to page 15"><span class="sp"><img src="assets/work/s15L.jpg" alt="" loading="lazy"><img src="assets/work/s15R.jpg" alt="" loading="lazy"></span><span>15</span></button><button class="th{{ wkC15 }}" data-dc-onclick="{{ wkG15 }}" aria-label="Go to page 16"><span class="sp"><img src="assets/work/s16L.jpg" alt="" loading="lazy"><img src="assets/work/s16R.jpg" alt="" loading="lazy"></span><span>16</span></button><button class="th{{ wkC16 }}" data-dc-onclick="{{ wkG16 }}" aria-label="Go to page 17"><span class="sp"><img src="assets/work/s17L.jpg" alt="" loading="lazy"><img src="assets/work/s17R.jpg" alt="" loading="lazy"></span><span>17</span></button><button class="th{{ wkC17 }}" data-dc-onclick="{{ wkG17 }}" aria-label="Go to page 18"><span class="sp"><img src="assets/work/s18L.jpg" alt="" loading="lazy"><img src="assets/work/s18R.jpg" alt="" loading="lazy"></span><span>18</span></button><button class="th{{ wkC18 }}" data-dc-onclick="{{ wkG18 }}" aria-label="Go to page 19"><span class="sp"><img src="assets/work/s19L.jpg" alt="" loading="lazy"><img src="assets/work/s19R.jpg" alt="" loading="lazy"></span><span>19</span></button><button class="th{{ wkC19 }}" data-dc-onclick="{{ wkG19 }}" aria-label="Go to page 20"><span class="sp"><img src="assets/work/s20L.jpg" alt="" loading="lazy"><img src="assets/work/s20R.jpg" alt="" loading="lazy"></span><span>20</span></button><button class="th{{ wkC20 }}" data-dc-onclick="{{ wkG20 }}" aria-label="Go to page 21"><span class="sp"><img src="assets/work/s21L.jpg" alt="" loading="lazy"><img src="assets/work/s21R.jpg" alt="" loading="lazy"></span><span>21</span></button><button class="th{{ wkC21 }}" data-dc-onclick="{{ wkG21 }}" aria-label="Go to page 22"><span class="sp"><img src="assets/work/s22L.jpg" alt="" loading="lazy"><img src="assets/work/s22R.jpg" alt="" loading="lazy"></span><span>22</span></button><button class="th{{ wkC22 }}" data-dc-onclick="{{ wkG22 }}" aria-label="Go to page 23"><span class="sp"><img src="assets/work/s23L.jpg" alt="" loading="lazy"><img src="assets/work/s23R.jpg" alt="" loading="lazy"></span><span>23</span></button><button class="th{{ wkC23 }}" data-dc-onclick="{{ wkG23 }}" aria-label="Go to page 24"><span class="sp"><img src="assets/work/s24L.jpg" alt="" loading="lazy"><img src="assets/work/s24R.jpg" alt="" loading="lazy"></span><span>24</span></button><button class="th{{ wkC24 }}" data-dc-onclick="{{ wkG24 }}" aria-label="Go to page 25"><span class="sp"><img src="assets/work/s25L.jpg" alt="" loading="lazy"><img src="assets/work/s25R.jpg" alt="" loading="lazy"></span><span>25</span></button><button class="th{{ wkC25 }}" data-dc-onclick="{{ wkG25 }}" aria-label="Go to page 26"><span class="sp"><img src="assets/work/s26L.jpg" alt="" loading="lazy"><img src="assets/work/s26R.jpg" alt="" loading="lazy"></span><span>26</span></button><button class="th{{ wkC26 }}" data-dc-onclick="{{ wkG26 }}" aria-label="Go to page 27"><span class="sp"><img src="assets/work/s27L.jpg" alt="" loading="lazy"><img src="assets/work/s27R.jpg" alt="" loading="lazy"></span><span>27</span></button><button class="th{{ wkC27 }}" data-dc-onclick="{{ wkG27 }}" aria-label="Go to page 28"><span class="sp"><img src="assets/work/s28L.jpg" alt="" loading="lazy"><img src="assets/work/s28R.jpg" alt="" loading="lazy"></span><span>28</span></button><button class="th{{ wkC28 }}" data-dc-onclick="{{ wkG28 }}" aria-label="Go to page 29"><span class="sp"><img src="assets/work/s29L.jpg" alt="" loading="lazy"><img src="assets/work/s29R.jpg" alt="" loading="lazy"></span><span>29</span></button><button class="th{{ wkC29 }}" data-dc-onclick="{{ wkG29 }}" aria-label="Go to page 30"><span class="sp"><img src="assets/work/s30L.jpg" alt="" loading="lazy"><img src="assets/work/s30R.jpg" alt="" loading="lazy"></span><span>30</span></button><button class="th{{ wkC30 }}" data-dc-onclick="{{ wkG30 }}" aria-label="Go to page 31"><span class="sp"><img src="assets/work/s31L.jpg" alt="" loading="lazy"><img src="assets/work/s31R.jpg" alt="" loading="lazy"></span><span>31</span></button><button class="th{{ wkC31 }}" data-dc-onclick="{{ wkG31 }}" aria-label="Go to page 32"><span class="sp"><img src="assets/work/s32L.jpg" alt="" loading="lazy"><img src="assets/work/s32R.jpg" alt="" loading="lazy"></span><span>32</span></button><button class="th{{ wkC32 }}" data-dc-onclick="{{ wkG32 }}" aria-label="Go to page 33"><span class="sp"><img src="assets/work/s33L.jpg" alt="" loading="lazy"><img src="assets/work/s33R.jpg" alt="" loading="lazy"></span><span>33</span></button><button class="th{{ wkC33 }}" data-dc-onclick="{{ wkG33 }}" aria-label="Go to page 34"><span class="sp"><img src="assets/work/s34L.jpg" alt="" loading="lazy"><img src="assets/work/s34R.jpg" alt="" loading="lazy"></span><span>34</span></button><button class="th{{ wkC34 }}" data-dc-onclick="{{ wkG34 }}" aria-label="Go to page 35"><span class="sp"><img src="assets/work/s35L.jpg" alt="" loading="lazy"><img src="assets/work/s35R.jpg" alt="" loading="lazy"></span><span>35</span></button><button class="th{{ wkC35 }}" data-dc-onclick="{{ wkG35 }}" aria-label="Go to page 36"><span class="sp"><img src="assets/work/s36L.jpg" alt="" loading="lazy"><img src="assets/work/s36R.jpg" alt="" loading="lazy"></span><span>36</span></button><button class="th{{ wkC36 }}" data-dc-onclick="{{ wkG36 }}" aria-label="Go to page 37"><span class="sp"><img src="assets/work/s37L.jpg" alt="" loading="lazy"><img src="assets/work/s37R.jpg" alt="" loading="lazy"></span><span>37</span></button><button class="th{{ wkC37 }}" data-dc-onclick="{{ wkG37 }}" aria-label="Go to page 38"><span class="sp"><img src="assets/work/s38L.jpg" alt="" loading="lazy"><img src="assets/work/s38R.jpg" alt="" loading="lazy"></span><span>38</span></button><button class="th{{ wkC38 }}" data-dc-onclick="{{ wkG38 }}" aria-label="Go to page 39"><span class="sp"><img src="assets/work/s39L.jpg" alt="" loading="lazy"><img src="assets/work/s39R.jpg" alt="" loading="lazy"></span><span>39</span></button><button class="th{{ wkC39 }}" data-dc-onclick="{{ wkG39 }}" aria-label="Go to page 40"><span class="sp"><img src="assets/work/s40L.jpg" alt="" loading="lazy"><img src="assets/work/s40R.jpg" alt="" loading="lazy"></span><span>40</span></button><button class="th{{ wkC40 }}" data-dc-onclick="{{ wkG40 }}" aria-label="Go to page 41"><span class="sp"><img src="assets/work/s41L.jpg" alt="" loading="lazy"><img src="assets/work/s41R.jpg" alt="" loading="lazy"></span><span>41</span></button><button class="th{{ wkC41 }}" data-dc-onclick="{{ wkG41 }}" aria-label="Go to page 42"><span class="sp"><img src="assets/work/s42L.jpg" alt="" loading="lazy"><img src="assets/work/s42R.jpg" alt="" loading="lazy"></span><span>42</span></button><button class="th{{ wkC42 }}" data-dc-onclick="{{ wkG42 }}" aria-label="Go to page 43"><span class="sp"><img src="assets/work/s43L.jpg" alt="" loading="lazy"><img src="assets/work/s43R.jpg" alt="" loading="lazy"></span><span>43</span></button><button class="th{{ wkC43 }}" data-dc-onclick="{{ wkG43 }}" aria-label="Go to page 44"><span class="sp"><img src="assets/work/s44S.jpg" alt="" loading="lazy"></span><span>44</span></button></div>
+    <div class="grid scroll" aria-label="All pages"><button class="th{{ wkC0 }}" data-dc-onclick="{{ wkG0 }}" aria-label="Go to page 1"><span class="sp"><i style="background-position:-0px -0px"></i></span><span>1</span></button><button class="th{{ wkC1 }}" data-dc-onclick="{{ wkG1 }}" aria-label="Go to page 2"><span class="sp"><i style="background-position:-80px -0px"></i><i style="background-position:-160px -0px"></i></span><span>2</span></button><button class="th{{ wkC2 }}" data-dc-onclick="{{ wkG2 }}" aria-label="Go to page 3"><span class="sp"><i style="background-position:-240px -0px"></i><i style="background-position:-320px -0px"></i></span><span>3</span></button><button class="th{{ wkC3 }}" data-dc-onclick="{{ wkG3 }}" aria-label="Go to page 4"><span class="sp"><i style="background-position:-400px -0px"></i><i style="background-position:-480px -0px"></i></span><span>4</span></button><button class="th{{ wkC4 }}" data-dc-onclick="{{ wkG4 }}" aria-label="Go to page 5"><span class="sp"><i style="background-position:-560px -0px"></i><i style="background-position:-640px -0px"></i></span><span>5</span></button><button class="th{{ wkC5 }}" data-dc-onclick="{{ wkG5 }}" aria-label="Go to page 6"><span class="sp"><i style="background-position:-720px -0px"></i><i style="background-position:-0px -104px"></i></span><span>6</span></button><button class="th{{ wkC6 }}" data-dc-onclick="{{ wkG6 }}" aria-label="Go to page 7"><span class="sp"><i style="background-position:-80px -104px"></i><i style="background-position:-160px -104px"></i></span><span>7</span></button><button class="th{{ wkC7 }}" data-dc-onclick="{{ wkG7 }}" aria-label="Go to page 8"><span class="sp"><i style="background-position:-240px -104px"></i><i style="background-position:-320px -104px"></i></span><span>8</span></button><button class="th{{ wkC8 }}" data-dc-onclick="{{ wkG8 }}" aria-label="Go to page 9"><span class="sp"><i style="background-position:-400px -104px"></i><i style="background-position:-480px -104px"></i></span><span>9</span></button><button class="th{{ wkC9 }}" data-dc-onclick="{{ wkG9 }}" aria-label="Go to page 10"><span class="sp"><i style="background-position:-560px -104px"></i><i style="background-position:-640px -104px"></i></span><span>10</span></button><button class="th{{ wkC10 }}" data-dc-onclick="{{ wkG10 }}" aria-label="Go to page 11"><span class="sp"><i style="background-position:-720px -104px"></i><i style="background-position:-0px -208px"></i></span><span>11</span></button><button class="th{{ wkC11 }}" data-dc-onclick="{{ wkG11 }}" aria-label="Go to page 12"><span class="sp"><i style="background-position:-80px -208px"></i><i style="background-position:-160px -208px"></i></span><span>12</span></button><button class="th{{ wkC12 }}" data-dc-onclick="{{ wkG12 }}" aria-label="Go to page 13"><span class="sp"><i style="background-position:-240px -208px"></i><i style="background-position:-320px -208px"></i></span><span>13</span></button><button class="th{{ wkC13 }}" data-dc-onclick="{{ wkG13 }}" aria-label="Go to page 14"><span class="sp"><i style="background-position:-400px -208px"></i><i style="background-position:-480px -208px"></i></span><span>14</span></button><button class="th{{ wkC14 }}" data-dc-onclick="{{ wkG14 }}" aria-label="Go to page 15"><span class="sp"><i style="background-position:-560px -208px"></i><i style="background-position:-640px -208px"></i></span><span>15</span></button><button class="th{{ wkC15 }}" data-dc-onclick="{{ wkG15 }}" aria-label="Go to page 16"><span class="sp"><i style="background-position:-720px -208px"></i><i style="background-position:-0px -312px"></i></span><span>16</span></button><button class="th{{ wkC16 }}" data-dc-onclick="{{ wkG16 }}" aria-label="Go to page 17"><span class="sp"><i style="background-position:-80px -312px"></i><i style="background-position:-160px -312px"></i></span><span>17</span></button><button class="th{{ wkC17 }}" data-dc-onclick="{{ wkG17 }}" aria-label="Go to page 18"><span class="sp"><i style="background-position:-240px -312px"></i><i style="background-position:-320px -312px"></i></span><span>18</span></button><button class="th{{ wkC18 }}" data-dc-onclick="{{ wkG18 }}" aria-label="Go to page 19"><span class="sp"><i style="background-position:-400px -312px"></i><i style="background-position:-480px -312px"></i></span><span>19</span></button><button class="th{{ wkC19 }}" data-dc-onclick="{{ wkG19 }}" aria-label="Go to page 20"><span class="sp"><i style="background-position:-560px -312px"></i><i style="background-position:-640px -312px"></i></span><span>20</span></button><button class="th{{ wkC20 }}" data-dc-onclick="{{ wkG20 }}" aria-label="Go to page 21"><span class="sp"><i style="background-position:-720px -312px"></i><i style="background-position:-0px -416px"></i></span><span>21</span></button><button class="th{{ wkC21 }}" data-dc-onclick="{{ wkG21 }}" aria-label="Go to page 22"><span class="sp"><i style="background-position:-80px -416px"></i><i style="background-position:-160px -416px"></i></span><span>22</span></button><button class="th{{ wkC22 }}" data-dc-onclick="{{ wkG22 }}" aria-label="Go to page 23"><span class="sp"><i style="background-position:-240px -416px"></i><i style="background-position:-320px -416px"></i></span><span>23</span></button><button class="th{{ wkC23 }}" data-dc-onclick="{{ wkG23 }}" aria-label="Go to page 24"><span class="sp"><i style="background-position:-400px -416px"></i><i style="background-position:-480px -416px"></i></span><span>24</span></button><button class="th{{ wkC24 }}" data-dc-onclick="{{ wkG24 }}" aria-label="Go to page 25"><span class="sp"><i style="background-position:-560px -416px"></i><i style="background-position:-640px -416px"></i></span><span>25</span></button><button class="th{{ wkC25 }}" data-dc-onclick="{{ wkG25 }}" aria-label="Go to page 26"><span class="sp"><i style="background-position:-720px -416px"></i><i style="background-position:-0px -520px"></i></span><span>26</span></button><button class="th{{ wkC26 }}" data-dc-onclick="{{ wkG26 }}" aria-label="Go to page 27"><span class="sp"><i style="background-position:-80px -520px"></i><i style="background-position:-160px -520px"></i></span><span>27</span></button><button class="th{{ wkC27 }}" data-dc-onclick="{{ wkG27 }}" aria-label="Go to page 28"><span class="sp"><i style="background-position:-240px -520px"></i><i style="background-position:-320px -520px"></i></span><span>28</span></button><button class="th{{ wkC28 }}" data-dc-onclick="{{ wkG28 }}" aria-label="Go to page 29"><span class="sp"><i style="background-position:-400px -520px"></i><i style="background-position:-480px -520px"></i></span><span>29</span></button><button class="th{{ wkC29 }}" data-dc-onclick="{{ wkG29 }}" aria-label="Go to page 30"><span class="sp"><i style="background-position:-560px -520px"></i><i style="background-position:-640px -520px"></i></span><span>30</span></button><button class="th{{ wkC30 }}" data-dc-onclick="{{ wkG30 }}" aria-label="Go to page 31"><span class="sp"><i style="background-position:-720px -520px"></i><i style="background-position:-0px -624px"></i></span><span>31</span></button><button class="th{{ wkC31 }}" data-dc-onclick="{{ wkG31 }}" aria-label="Go to page 32"><span class="sp"><i style="background-position:-80px -624px"></i><i style="background-position:-160px -624px"></i></span><span>32</span></button><button class="th{{ wkC32 }}" data-dc-onclick="{{ wkG32 }}" aria-label="Go to page 33"><span class="sp"><i style="background-position:-240px -624px"></i><i style="background-position:-320px -624px"></i></span><span>33</span></button><button class="th{{ wkC33 }}" data-dc-onclick="{{ wkG33 }}" aria-label="Go to page 34"><span class="sp"><i style="background-position:-400px -624px"></i><i style="background-position:-480px -624px"></i></span><span>34</span></button><button class="th{{ wkC34 }}" data-dc-onclick="{{ wkG34 }}" aria-label="Go to page 35"><span class="sp"><i style="background-position:-560px -624px"></i><i style="background-position:-640px -624px"></i></span><span>35</span></button><button class="th{{ wkC35 }}" data-dc-onclick="{{ wkG35 }}" aria-label="Go to page 36"><span class="sp"><i style="background-position:-720px -624px"></i><i style="background-position:-0px -728px"></i></span><span>36</span></button><button class="th{{ wkC36 }}" data-dc-onclick="{{ wkG36 }}" aria-label="Go to page 37"><span class="sp"><i style="background-position:-80px -728px"></i><i style="background-position:-160px -728px"></i></span><span>37</span></button><button class="th{{ wkC37 }}" data-dc-onclick="{{ wkG37 }}" aria-label="Go to page 38"><span class="sp"><i style="background-position:-240px -728px"></i><i style="background-position:-320px -728px"></i></span><span>38</span></button><button class="th{{ wkC38 }}" data-dc-onclick="{{ wkG38 }}" aria-label="Go to page 39"><span class="sp"><i style="background-position:-400px -728px"></i><i style="background-position:-480px -728px"></i></span><span>39</span></button><button class="th{{ wkC39 }}" data-dc-onclick="{{ wkG39 }}" aria-label="Go to page 40"><span class="sp"><i style="background-position:-560px -728px"></i><i style="background-position:-640px -728px"></i></span><span>40</span></button><button class="th{{ wkC40 }}" data-dc-onclick="{{ wkG40 }}" aria-label="Go to page 41"><span class="sp"><i style="background-position:-720px -728px"></i><i style="background-position:-0px -832px"></i></span><span>41</span></button><button class="th{{ wkC41 }}" data-dc-onclick="{{ wkG41 }}" aria-label="Go to page 42"><span class="sp"><i style="background-position:-80px -832px"></i><i style="background-position:-160px -832px"></i></span><span>42</span></button><button class="th{{ wkC42 }}" data-dc-onclick="{{ wkG42 }}" aria-label="Go to page 43"><span class="sp"><i style="background-position:-240px -832px"></i><i style="background-position:-320px -832px"></i></span><span>43</span></button><button class="th{{ wkC43 }}" data-dc-onclick="{{ wkG43 }}" aria-label="Go to page 44"><span class="sp"><i style="background-position:-400px -832px"></i></span><span>44</span></button></div>
     </sc-if>
     <div class="tbar" role="toolbar" aria-label="Portfolio controls">
       <button class="tb" data-dc-onclick="{{ wkPrev }}" disabled="{{ wkFirst }}" aria-label="Previous page"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="15,4 7,12 15,20"/></svg></button>
@@ -158,10 +157,9 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
       <button class="tb{{ wkGridOn }}" data-dc-onclick="{{ wkGridT }}" aria-pressed="{{ wkGrid }}" aria-label="All pages"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5"/><rect x="13.5" y="4" width="6.5" height="6.5"/><rect x="4" y="13.5" width="6.5" height="6.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5"/></svg></button>
       <button class="tb" data-dc-onclick="{{ wkZin }}" disabled="{{ wkZmax }}" aria-label="Zoom in"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.5" y1="15.5" x2="20.5" y2="20.5"/><line x1="7.5" y1="10.5" x2="13.5" y2="10.5"/><line x1="10.5" y1="7.5" x2="10.5" y2="13.5"/></svg></button>
       <button class="tb" data-dc-onclick="{{ wkZout }}" disabled="{{ wkZmin }}" aria-label="Zoom out"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.5" y1="15.5" x2="20.5" y2="20.5"/><line x1="7.5" y1="10.5" x2="13.5" y2="10.5"/></svg></button>
-      <button class="tb{{ wkFsOn }}" data-dc-onclick="{{ wkFsT }}" aria-pressed="{{ wkFsP }}" aria-label="Full screen"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="14,4 20,4 20,10"/><line x1="20" y1="4" x2="13.5" y2="10.5"/><polyline points="10,20 4,20 4,14"/><line x1="4" y1="20" x2="10.5" y2="13.5"/><polyline points="4,10 4,4 10,4"/><line x1="4" y1="4" x2="10.5" y2="10.5"/><polyline points="20,14 20,20 14,20"/><line x1="20" y1="20" x2="13.5" y2="13.5"/></svg></button>
     </div>
-    <div aria-hidden="true" style="display: none"><img data-dc-src="{{ wkP1 }}" alt=""><img data-dc-src="{{ wkP2 }}" alt=""><img data-dc-src="{{ wkP3 }}" alt=""><img data-dc-src="{{ wkP4 }}" alt=""></div>
     </div>
+    <button class="back wkback" data-dc-onclick="{{ goBack }}"><svg aria-hidden="true" width="14" height="16" viewBox="0 0 14 16"><polygon points="14,0 0,8 14,16" fill="currentColor"></polygon></svg>BACK</button>
   </div>
   </sc-if>
   <sc-if value="{{ infoOpen }}" hint-placeholder-val="{{ false }}">
@@ -219,7 +217,7 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
   </div>
   </sc-if>
   <sc-if value="{{ cvOpen }}" hint-placeholder-val="{{ false }}">
-  <div class="info scroll" tabindex="0" aria-label="CV" style="width: 756px; box-sizing: border-box; padding: 116px 20px 32px 0; overflow-y: auto; display: flex; flex-direction: column; gap: 24px; font-size: 17px; line-height: 1.45; color: #999999">
+  <div class="info scroll scr2" tabindex="0" aria-label="CV" style="width: 756px; box-sizing: border-box; padding: 116px 20px 32px 0; overflow-y: auto; display: flex; flex-direction: column; gap: 24px; font-size: 17px; line-height: 1.45; color: #999999">
     <section style="display: flex; flex-direction: column; gap: 4px">
       <h2 style="margin: 0 0 4px; font-family: MYTUPI, sans-serif; font-size: 17px; font-weight: 700; color: #999999">01 — EDUCATION</h2>
       <p style="margin: 0">Master of Architecture (M.Arch.): <i>Kent State University</i> <b>2026</b></p>
@@ -252,7 +250,7 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
   </div>
   </sc-if>
   <sc-if value="{{ aboutOpen }}" hint-placeholder-val="{{ false }}">
-  <div class="info scroll" tabindex="0" aria-label="About IN — BEAU" style="width: 756px; box-sizing: border-box; padding: 116px 20px 32px 0; overflow-y: auto; display: flex; flex-direction: column; gap: 24px; font-size: 17px; line-height: 1.45; color: #999999">
+  <div class="info scroll scr2" tabindex="0" aria-label="About IN — BEAU" style="width: 756px; box-sizing: border-box; padding: 116px 20px 32px 0; overflow-y: auto; display: flex; flex-direction: column; gap: 24px; font-size: 17px; line-height: 1.45; color: #999999">
     <p style="margin: 0"><b>IN — BEAU</b> is not an architectural practice or design studio, but rather an ongoing design research initiative and architectural philosophy concerned with the intentional pursuit of beauty.</p>
     <p style="margin: 0">Within contemporary architectural practice and discourse, beauty, and the broader subject of aesthetics, are frequently approached with hesitation, indifference, or outright disregard. In a built environment increasingly shaped by corporate interests, economic efficiency, and transnational capital, beauty and meaning are often relegated to the status of incidental byproducts of design or dismissed as matters of individual subjectivity. <b>IN — BEAU</b> challenges this attitude by positioning beauty as a conscious design objective rather than an accidental consequence of architectural production.</p>
     <p style="margin: 0"><b>IN — BEAU</b> means <b>Intentional Beauty.</b></p>
@@ -276,9 +274,6 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
 <sc-if value="{{ infoOpen }}" hint-placeholder-val="{{ false }}">
 <img class="info" src="assets/andrew-kidd.png" alt="Andrew Kidd" style="position: absolute; right: -40px; bottom: 0; display: block; width: 525px; height: 680px">
 </sc-if>
-<sc-if value="{{ anyOpen }}" hint-placeholder-val="{{ false }}">
-<div style="margin-top: 8px"><button class="back" data-dc-onclick="{{ goBack }}"><svg aria-hidden="true" width="14" height="16" viewBox="0 0 14 16"><polygon points="14,0 0,8 14,16" fill="currentColor"></polygon></svg>BACK</button></div>
-</sc-if>
 
 </div>
 </div></div>
@@ -292,21 +287,41 @@ class Component extends DCLogic {
     this.views = [[null, "assets/work/s01S.jpg"], ["assets/work/s02L.jpg", "assets/work/s02R.jpg"], ["assets/work/s03L.jpg", "assets/work/s03R.jpg"], ["assets/work/s04L.jpg", "assets/work/s04R.jpg"], ["assets/work/s05L.jpg", "assets/work/s05R.jpg"], ["assets/work/s06L.jpg", "assets/work/s06R.jpg"], ["assets/work/s07L.jpg", "assets/work/s07R.jpg"], ["assets/work/s08L.jpg", "assets/work/s08R.jpg"], ["assets/work/s09L.jpg", "assets/work/s09R.jpg"], ["assets/work/s10L.jpg", "assets/work/s10R.jpg"], ["assets/work/s11L.jpg", "assets/work/s11R.jpg"], ["assets/work/s12L.jpg", "assets/work/s12R.jpg"], ["assets/work/s13L.jpg", "assets/work/s13R.jpg"], ["assets/work/s14L.jpg", "assets/work/s14R.jpg"], ["assets/work/s15L.jpg", "assets/work/s15R.jpg"], ["assets/work/s16L.jpg", "assets/work/s16R.jpg"], ["assets/work/s17L.jpg", "assets/work/s17R.jpg"], ["assets/work/s18L.jpg", "assets/work/s18R.jpg"], ["assets/work/s19L.jpg", "assets/work/s19R.jpg"], ["assets/work/s20L.jpg", "assets/work/s20R.jpg"], ["assets/work/s21L.jpg", "assets/work/s21R.jpg"], ["assets/work/s22L.jpg", "assets/work/s22R.jpg"], ["assets/work/s23L.jpg", "assets/work/s23R.jpg"], ["assets/work/s24L.jpg", "assets/work/s24R.jpg"], ["assets/work/s25L.jpg", "assets/work/s25R.jpg"], ["assets/work/s26L.jpg", "assets/work/s26R.jpg"], ["assets/work/s27L.jpg", "assets/work/s27R.jpg"], ["assets/work/s28L.jpg", "assets/work/s28R.jpg"], ["assets/work/s29L.jpg", "assets/work/s29R.jpg"], ["assets/work/s30L.jpg", "assets/work/s30R.jpg"], ["assets/work/s31L.jpg", "assets/work/s31R.jpg"], ["assets/work/s32L.jpg", "assets/work/s32R.jpg"], ["assets/work/s33L.jpg", "assets/work/s33R.jpg"], ["assets/work/s34L.jpg", "assets/work/s34R.jpg"], ["assets/work/s35L.jpg", "assets/work/s35R.jpg"], ["assets/work/s36L.jpg", "assets/work/s36R.jpg"], ["assets/work/s37L.jpg", "assets/work/s37R.jpg"], ["assets/work/s38L.jpg", "assets/work/s38R.jpg"], ["assets/work/s39L.jpg", "assets/work/s39R.jpg"], ["assets/work/s40L.jpg", "assets/work/s40R.jpg"], ["assets/work/s41L.jpg", "assets/work/s41R.jpg"], ["assets/work/s42L.jpg", "assets/work/s42R.jpg"], ["assets/work/s43L.jpg", "assets/work/s43R.jpg"], ["assets/work/s44S.jpg", null]];
   }
   pick(k) {
-    if (k === 'work') this.setState({ active: k, wi: 0, ft: null, z: 1, grid: false, edit: false, fsv: false });
+    if (k === 'work') { this._busy = false; clearTimeout(this._ft); this.setState({ active: k, wi: 0, ft: null, z: 1, grid: false, edit: false }); this.warm(0); }
     else this.setState({ active: k });
   }
   jump(i) {
-    clearTimeout(this._ft);
+    clearTimeout(this._ft); this._busy = false;
     const t = Math.max(0, Math.min(this.views.length - 1, i));
-    this.setState({ wi: t, ft: null, grid: false, edit: false });
+    this.decode(this.views[t]).then(() => { this.setState({ wi: t, ft: null, grid: false, edit: false }); this.warm(t); });
+  }
+  decode(list) {
+    return Promise.all(list.filter(Boolean).map((src) => new Promise((res) => {
+      const im = new Image(); im.src = src;
+      (im.decode ? im.decode() : Promise.resolve()).then(res, res);
+      setTimeout(res, 1500);
+    })));
+  }
+  warm(i) {
+    const V = this.views;
+    [i - 1, i + 1, i + 2].forEach((k) => { if (k >= 0 && k < V.length) this.decode(V[k]); });
   }
   turn(d) {
-    if (this.state.ft !== null) return;
+    if (this.state.ft !== null || this._busy) return;
     const to = this.state.wi + d;
     if (to < 0 || to >= this.views.length) return;
-    this.setState({ ft: to });
-    clearTimeout(this._ft);
-    this._ft = setTimeout(() => this.setState({ wi: to, ft: null }), 900);
+    this._busy = true;
+    this.decode(this.views[to]).then(() => {
+      requestAnimationFrame(() => {
+        this.setState({ ft: to });
+        clearTimeout(this._ft);
+        this._ft = setTimeout(() => {
+          this.setState({ wi: to, ft: null });
+          this._busy = false;
+          this.warm(to);
+        }, 1020);
+      });
+    });
   }
   workVals() {
     const V = this.views, n = V.length, wi = this.state.wi, ft = this.state.ft;
@@ -315,7 +330,7 @@ class Component extends DCLogic {
     const ul = prv ? tgt[0] : cur[0], ur = nxt ? tgt[1] : cur[1];
     const lf = nxt ? cur[1] : prv ? cur[0] : null, lb = nxt ? tgt[0] : prv ? tgt[1] : null;
     const show = ft !== null ? ft : wi;
-    const shift = show === 0 ? -184 : show === n - 1 ? 184 : 0;
+    const shift = show === 0 ? -303.5 : show === n - 1 ? 303.5 : 0;
     const vis = (x) => (x ? 'visible' : 'hidden');
     const src = (x) => x || V[0][1];
     const pre = [V[Math.min(n - 1, wi + 1)], V[Math.max(0, wi - 1)]];
@@ -333,12 +348,10 @@ class Component extends DCLogic {
       wkBlur: (e) => { const v = parseInt(e && e.target ? e.target.value : '', 10); if (v >= 1 && v <= n && v - 1 !== wi) this.jump(v - 1); else this.setState({ edit: false }); },
       wkGrid: this.state.grid, wkGridOn: this.state.grid ? ' on' : '',
       wkGridT: () => this.setState({ grid: !this.state.grid, edit: false }),
-      wkZ: this.state.z, wkZW: 736 * this.state.z, wkZH: 476 * this.state.z, wkOv: this.state.z > 1 ? 'auto' : 'visible',
+      wkZ: this.state.z, wkZW: 1214 * this.state.z, wkZH: 785 * this.state.z, wkOv: this.state.z > 1 ? 'auto' : 'visible',
       wkZmax: this.state.z >= 2, wkZmin: this.state.z <= 1,
       wkZin: () => this.setState({ z: Math.min(2, this.state.z + 0.5) }),
       wkZout: () => this.setState({ z: Math.max(1, this.state.z - 0.5) }),
-      wkFs: this.state.fsv ? 1.5 : 1, wkFsC: this.state.fsv ? ' wkfs' : '', wkFsOn: this.state.fsv ? ' on' : '', wkFsP: this.state.fsv ? 'true' : 'false',
-      wkFsT: () => this.setState({ fsv: !this.state.fsv }), wkFsOff: () => this.setState({ fsv: false }),
       ...Object.fromEntries(V.map((_, i) => ['wkG' + i, () => this.jump(i)])),
       ...Object.fromEntries(V.map((_, i) => ['wkC' + i, i === wi ? ' cur' : '']))
     };
@@ -383,9 +396,8 @@ __dcMount(document.getElementById('stage'), Component);
 function fit(){var st=document.getElementById('stage'),f=document.getElementById('frame'),r=document.documentElement.style;
  if(mq.matches){st.style.transform='';f.style.width='';f.style.height='';
   st.firstElementChild.style.paddingLeft='';
-  r.setProperty('--mz',Math.max(.3,Math.min(1,(innerWidth-68)/736,(innerHeight-110)/476)).toFixed(4));
-  r.setProperty('--mzf',Math.min((innerWidth-16)/736,(innerHeight-150)/476).toFixed(4));return;}
- var s=Math.min(innerWidth/1440,innerHeight/900),pl=48/s;st.style.transform='scale('+s+')';st.firstElementChild.style.paddingLeft=pl+'px';r.setProperty('--pl',pl+'px');f.style.width=1440*s+'px';f.style.height=900*s+'px';}
+  r.setProperty('--mzf',Math.min((innerWidth-16)/1214,(innerHeight-160)/785).toFixed(4));return;}
+ var s=Math.min(innerWidth/1440,innerHeight/900),pl=48/s;st.style.transform='scale('+s+')';st.firstElementChild.style.paddingLeft=pl+'px';r.setProperty('--pl',pl+'px');r.setProperty('--ow',(innerWidth/s)+'px');r.setProperty('--oh',(innerHeight/s)+'px');r.setProperty('--oy',((innerHeight/s-900)/2)+'px');f.style.width=1440*s+'px';f.style.height=900*s+'px';}
 addEventListener('resize',fit);addEventListener('orientationchange',fit);fit();})();
 </script>
 </body>
