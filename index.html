@@ -84,7 +84,7 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
 .m #stage .slide{height:auto !important}
 .m #stage .slide img,.m #stage .slide [data-picture-slot]{width:100% !important;height:auto !important;aspect-ratio:736/419;object-fit:cover;align-self:stretch !important}
 .m #stage .slide img[src*="counter-shore"]{aspect-ratio:503/419}
-.m #stage [aria-label="Andrew Kidd"] img{width:100% !important;max-width:372px;height:auto !important;aspect-ratio:1056/994;margin-left:auto !important;margin-right:auto !important}.m #stage .kgrid{grid-template-columns:1fr !important;row-gap:16px}
+.m #stage [aria-label="Andrew Kidd"] img{width:100% !important;max-width:372px;height:auto !important;aspect-ratio:1056/994;margin-left:auto !important;margin-right:auto !important}.m #stage .kgrid{grid-template-columns:1fr !important;row-gap:16px}.m #stage [aria-label="Andrew Kidd"]{margin-left:0 !important}
 .m #stage img.info{position:static !important;width:100% !important;max-width:460px;height:auto !important;margin:24px auto 0}
 .m #stage .back{margin-top:12px}.m #stage .mback{display:inline-flex;align-self:flex-start;margin-top:18px}.m #stage .cvr{grid-template-columns:1fr !important;row-gap:2px}.m #stage .cvy{font-size:14px !important}.m #stage .cvy span{display:inline !important}.m #stage .cvy span+span::before{content:', '}.m #stage .cvt.cvb{font-size:18px !important}.m #stage .cvtitle{font-size:22px !important}.m #stage .resume img{width:100% !important;height:auto !important;aspect-ratio:2040/2640;margin-left:0 !important}
 .m #stage .wkfs{position:fixed !important;inset:0;z-index:50;display:flex !important;flex-direction:column;justify-content:center;align-items:center;padding:0 0 56px !important}
@@ -168,8 +168,8 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
   </div>
   </sc-if>
   <sc-if value="{{ infoOpen }}" hint-placeholder-val="{{ false }}">
-  <div class="info scroll scr2" tabindex="0" aria-label="Andrew Kidd" style="width: 736px; flex-shrink: 0; box-sizing: border-box; padding-top: 116px; padding-bottom: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 16px; font-size: 17px; line-height: 1.45; color: #999999">
-    <div class="kgrid" style="display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; align-items: center">
+  <div class="info scroll scr2" tabindex="0" aria-label="Andrew Kidd" style="width: 736px; flex-shrink: 0; margin-left: -120px; box-sizing: border-box; padding-top: 116px; padding-bottom: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 16px; font-size: 17px; line-height: 1.45; color: #999999">
+    <div class="kgrid" style="display: grid; grid-template-columns: 352px 1fr; column-gap: 40px; align-items: center; max-width: 856px">
       <img src="assets/andrew-kidd-color.jpg" alt="Andrew Kidd" style="display: block; width: 352px; height: 331px; object-fit: contain">
       <div class="ktext" style="display: flex; flex-direction: column; gap: 14px">
         <p style="margin: 0">Andrew Kidd is an emerging architectural designer from Northern Kentucky whose creative career began in 2019 as a graphic designer, airbrush artist, and digital marketer. As the founder of <b>Nxrth 471,</b> an independent clothing brand, he collaborated with various cult icons within the underground fashion and hip-hop communities.</p>
