@@ -23,7 +23,7 @@ a{color:#999999;text-decoration:none}a:hover{color:#ffa4e3}
 .arr{background:none;border:0;padding:0;width:22px;height:64px;display:flex;color:#999999;cursor:pointer;transition:color .2s}.arr:hover:not(:disabled){color:rgba(153,153,153,.35)}.arr:disabled{color:rgba(153,153,153,.35);cursor:default}
 .dot{background:none;border:0;width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:#999999;cursor:pointer;transition:color .2s}.dot:hover{color:#ffa4e3}
 .back{background:none;border:0;padding:10px 0;display:inline-flex;align-items:center;gap:10px;font-family:MYTUPI,sans-serif;font-weight:700;font-size:20px;color:#999999;cursor:pointer;transition:color .2s}.back:hover,.back:focus-visible{color:#ffa4e3}
-.mback{display:none}.cvtitle{margin:0;font-family:MYTUPI,sans-serif;font-size:28px;font-weight:700;color:#999999}.cvc{margin:-14px 0 0;font-size:15px}.cvs{display:flex;flex-direction:column;gap:12px}.cvh{margin:0 0 2px;font-family:MYTUPI,sans-serif;font-size:20px;font-weight:700;color:#999999}.cvr{display:grid;grid-template-columns:84px 1fr;column-gap:20px}.cvy{font-size:15px;line-height:1.5}.cvt{margin:0}.cvt.cvb{font-size:20px;line-height:1.3}.cvd{margin:4px 0 0;font-size:15px;line-height:1.4;font-style:italic}.cvd.cvn{font-style:normal}.cvt .li{margin-right:-19px}.info br.keep:not(.all){display:none}
+.mback{display:none}.cvhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}.cvlab{font-size:15px;letter-spacing:.02em}.cvtitle{margin:0;font-family:MYTUPI,sans-serif;font-size:28px;font-weight:700;color:#999999}.cvc{margin:-14px 0 0;font-size:15px}.cvs{display:flex;flex-direction:column;gap:12px}.cvh{margin:0 0 2px;font-family:MYTUPI,sans-serif;font-size:20px;font-weight:700;color:#999999}.cvr{display:grid;grid-template-columns:84px 1fr;column-gap:20px}.cvy{font-size:15px;line-height:1.5}.cvt{margin:0}.cvt.cvb{font-size:20px;line-height:1.3}.cvd{margin:4px 0 0;font-size:15px;line-height:1.4;font-style:italic}.cvd.cvn{font-style:normal}.cvt .li{margin-right:-19px}.info br.keep:not(.all){display:none}
 .wkfs{position:absolute;inset:0;z-index:20;background:#fff}
 .wkbox{position:absolute;left:113px;top:22px;width:1214px;height:785px}
 .book{transition:transform 1s cubic-bezier(.645,.045,.355,1);will-change:transform}
@@ -229,7 +229,7 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
   </sc-if>
   <sc-if value="{{ cvOpen }}" hint-placeholder-val="{{ false }}">
   <div class="info scroll scr2" tabindex="0" aria-label="CV" style="width: 756px; box-sizing: border-box; padding: 116px 20px 32px 0; overflow-y: auto; display: flex; flex-direction: column; gap: 24px; font-size: 17px; line-height: 1.45; color: #999999">
-    <h2 class="cvtitle">CURRICULUM VITAE</h2>
+    <div class="cvhead"><h2 class="cvtitle">ANDREW KIDD</h2><span class="cvlab">CURRICULUM VITAE</span></div>
     <p class="cvc">Phone: +1 (859)-907-0334, Email: <a class="aw" href="mailto:akidd14@kent.edu" style="color: #999999">akidd14@kent.edu</a>, Website: IN-BEAU.com/andrewkidd</p>
     <section class="cvs">
       <h2 class="cvh">EDUCATION</h2>
