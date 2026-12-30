@@ -86,7 +86,7 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
 .m #stage .slide img[src*="counter-shore"]{aspect-ratio:503/419}
 .m #stage [aria-label="Andrew Kidd"] img{width:100% !important;max-width:372px;height:auto !important;aspect-ratio:4/3;margin-left:auto !important;margin-right:auto !important}
 .m #stage img.info{position:static !important;width:100% !important;max-width:460px;height:auto !important;margin:24px auto 0}
-.m #stage .back{margin-top:12px}.m #stage .mback{display:inline-flex;align-self:flex-start;margin-top:18px}
+.m #stage .back{margin-top:12px}.m #stage .mback{display:inline-flex;align-self:flex-start;margin-top:18px}.m #stage .resume img{width:100% !important;height:auto !important;aspect-ratio:2040/2640;margin-left:0 !important}
 .m #stage .wkfs{position:fixed !important;inset:0;z-index:50;display:flex !important;flex-direction:column;justify-content:center;align-items:center;padding:0 0 56px !important}
 .m #stage .wkbox{position:relative !important;left:auto !important;top:auto !important;width:calc(1214px * var(--mzf,1)) !important;height:auto !important}
 .m #stage .wkbox > .scroll{position:relative !important;zoom:var(--mzf,1)}
@@ -174,6 +174,11 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
     <p style="margin: 0"><b>Upon transitioning into architecture, Kidd carried this same passion for design into a new discipline,</b> attending Kent State University in 2021 and earning his Bachelor of Architecture in 2025 <br> and Master of Architecture in 2026.</p>
     <p style="margin: 0">He currently works with <b>Axi:Ome</b> in Cleveland, contributing to projects and proposals across various scales and typologies, including cultural, residential, and commercial architecture. His architectural interests center on the intentional integration of aesthetics and meaning as fundamental components <br> of design, rather than incidental outcomes of it.</p>
     <p style="margin: 0">Through his professional and independent work, Kidd seeks to contribute to an architectural culture <br> in which <b>beauty is regarded as a vital consideration in both the built environment and broader disciplinary discourse.</b></p>
+  </div>
+  </sc-if>
+  <sc-if value="{{ resumeOpen }}" hint-placeholder-val="{{ false }}">
+  <div class="info scroll scr2 resume" tabindex="0" aria-label="Resume" style="width: 756px; box-sizing: border-box; padding: 116px 20px 40px 0; overflow-y: auto; display: flex; flex-direction: column; color: #999999">
+    <img src="assets/resume.jpg" alt="Andrew Kidd — résumé" style="display: block; width: 680px; height: 880px; flex-shrink: 0; margin-left: 12px; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18)">
   </div>
   </sc-if>
   <sc-if value="{{ awardsOpen }}" hint-placeholder-val="{{ false }}">
@@ -369,6 +374,7 @@ class Component extends DCLogic {
       aboutOpen: a === 'about',
       cvOpen: a === 'cv',
       awardsOpen: a === 'awards',
+      resumeOpen: a === 'resume',
       aw0: this.state.aw === 0, aw1: this.state.aw === 1, aw2: this.state.aw === 2,
       awFirst: this.state.aw === 0, awLast: this.state.aw === 2,
       awOn0: this.state.aw === 0, awOn1: this.state.aw === 1, awOn2: this.state.aw === 2,
