@@ -73,7 +73,7 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
 .m #stage h1{font-size:max(36px,min(14vw,13vh,96px)) !important;letter-spacing:-1px !important}
 .m #stage .kidd{font-size:22px !important}
 .m #stage nav{margin-top:22px !important;gap:14px !important}
-.m #stage nav a span:first-child{font-size:30px !important;width:54px !important}
+.m #stage nav a span:first-child{font-size:30px !important;width:42px !important}
 .m #stage nav a span:last-child{font-size:20px !important}
 .m #stage > div > div:first-child:has(.info) nav{display:none !important}
 .m #stage div.info{width:auto !important;padding-top:28px !important;height:auto !important;overflow:visible !important;padding-right:0 !important}
@@ -107,12 +107,11 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
       <button class="kidd" data-dc-onclick="{{ toggleKidd }}" aria-expanded="{{ infoOpen }}" style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 28px; color: {{ c_kidd }}">ANDREW KIDD</button>
     </div>
     <nav aria-label="Main" style="margin-top: 32px; display: flex; flex-direction: column; gap: 22px">
-      <a href="#work" class="nl" data-dc-onclick="{{ pick_work }}" style="display: flex; align-items: baseline; gap: 18px; color: {{ c_work }}"><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 44px; width: 76px">01.</span><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 28px">SELECTED WORK</span></a>
-      <a href="#resume" class="nl" data-dc-onclick="{{ pick_resume }}" style="display: flex; align-items: baseline; gap: 18px; color: {{ c_resume }}"><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 44px; width: 76px">02.</span><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 28px">RESUME</span></a>
-      <a href="#cv" class="nl" data-dc-onclick="{{ pick_cv }}" style="display: flex; align-items: baseline; gap: 18px; color: {{ c_cv }}"><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 44px; width: 76px">03.</span><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 28px">CV</span></a>
-      <a href="#awards" class="nl" data-dc-onclick="{{ pick_awards }}" style="display: flex; align-items: baseline; gap: 18px; color: {{ c_awards }}"><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 44px; width: 76px">04.</span><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 28px">AWARDS</span></a>
-      <a href="#writing" class="nl" data-dc-onclick="{{ pick_writing }}" style="display: flex; align-items: baseline; gap: 18px; color: {{ c_writing }}"><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 44px; width: 76px">05.</span><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 28px">WRITING</span></a>
-      <a href="#about" class="nl" data-dc-onclick="{{ pick_about }}" style="display: flex; align-items: baseline; gap: 18px; color: {{ c_about }}"><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 44px; width: 76px">06.</span><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 28px">ABOUT</span></a>
+      <a href="#about" class="nl" data-dc-onclick="{{ pick_about }}" style="display: flex; align-items: baseline; gap: 16px; color: {{ c_about }}"><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 44px; width: 61px">01.</span><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 28px">ABOUT</span></a>
+      <a href="#work" class="nl" data-dc-onclick="{{ pick_work }}" style="display: flex; align-items: baseline; gap: 16px; color: {{ c_work }}"><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 44px; width: 61px">02.</span><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 28px">SELECTED WORK</span></a>
+      <a href="#cv" class="nl" data-dc-onclick="{{ pick_cv }}" style="display: flex; align-items: baseline; gap: 16px; color: {{ c_cv }}"><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 44px; width: 61px">03.</span><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 28px">CV</span></a>
+      <a href="#resume" class="nl" data-dc-onclick="{{ pick_resume }}" style="display: flex; align-items: baseline; gap: 16px; color: {{ c_resume }}"><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 44px; width: 61px">04.</span><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 28px">RESUME</span></a>
+      <a href="#awards" class="nl" data-dc-onclick="{{ pick_awards }}" style="display: flex; align-items: baseline; gap: 16px; color: {{ c_awards }}"><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 44px; width: 61px">05.</span><span style="font-family: MYTUPI, sans-serif; font-weight: 700; font-size: 28px">AWARDS</span></a>
     </nav>
     <sc-if value="{{ anyOpen }}" hint-placeholder-val="{{ false }}">
     <button class="back mback" data-dc-onclick="{{ goBack }}"><svg aria-hidden="true" width="14" height="16" viewBox="0 0 14 16"><polygon points="14,0 0,8 14,16" fill="currentColor"></polygon></svg>BACK</button>
@@ -287,7 +286,7 @@ html:not(.m) #stage{width:1440px;height:900px;transform-origin:0 0}
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { active: null, aw: 0, wi: 0, ft: null, z: 1, grid: false, edit: false, fsv: false };
+    this.state = { active: 'about', aw: 0, wi: 0, ft: null, z: 1, grid: false, edit: false, fsv: false };
     this.views = [[null, "assets/work/s01S.jpg"], ["assets/work/s02L.jpg", "assets/work/s02R.jpg"], ["assets/work/s03L.jpg", "assets/work/s03R.jpg"], ["assets/work/s04L.jpg", "assets/work/s04R.jpg"], ["assets/work/s05L.jpg", "assets/work/s05R.jpg"], ["assets/work/s06L.jpg", "assets/work/s06R.jpg"], ["assets/work/s07L.jpg", "assets/work/s07R.jpg"], ["assets/work/s08L.jpg", "assets/work/s08R.jpg"], ["assets/work/s09L.jpg", "assets/work/s09R.jpg"], ["assets/work/s10L.jpg", "assets/work/s10R.jpg"], ["assets/work/s11L.jpg", "assets/work/s11R.jpg"], ["assets/work/s12L.jpg", "assets/work/s12R.jpg"], ["assets/work/s13L.jpg", "assets/work/s13R.jpg"], ["assets/work/s14L.jpg", "assets/work/s14R.jpg"], ["assets/work/s15L.jpg", "assets/work/s15R.jpg"], ["assets/work/s16L.jpg", "assets/work/s16R.jpg"], ["assets/work/s17L.jpg", "assets/work/s17R.jpg"], ["assets/work/s18L.jpg", "assets/work/s18R.jpg"], ["assets/work/s19L.jpg", "assets/work/s19R.jpg"], ["assets/work/s20L.jpg", "assets/work/s20R.jpg"], ["assets/work/s21L.jpg", "assets/work/s21R.jpg"], ["assets/work/s22L.jpg", "assets/work/s22R.jpg"], ["assets/work/s23L.jpg", "assets/work/s23R.jpg"], ["assets/work/s24L.jpg", "assets/work/s24R.jpg"], ["assets/work/s25L.jpg", "assets/work/s25R.jpg"], ["assets/work/s26L.jpg", "assets/work/s26R.jpg"], ["assets/work/s27L.jpg", "assets/work/s27R.jpg"], ["assets/work/s28L.jpg", "assets/work/s28R.jpg"], ["assets/work/s29L.jpg", "assets/work/s29R.jpg"], ["assets/work/s30L.jpg", "assets/work/s30R.jpg"], ["assets/work/s31L.jpg", "assets/work/s31R.jpg"], ["assets/work/s32L.jpg", "assets/work/s32R.jpg"], ["assets/work/s33L.jpg", "assets/work/s33R.jpg"], ["assets/work/s34L.jpg", "assets/work/s34R.jpg"], ["assets/work/s35L.jpg", "assets/work/s35R.jpg"], ["assets/work/s36L.jpg", "assets/work/s36R.jpg"], ["assets/work/s37L.jpg", "assets/work/s37R.jpg"], ["assets/work/s38L.jpg", "assets/work/s38R.jpg"], ["assets/work/s39L.jpg", "assets/work/s39R.jpg"], ["assets/work/s40L.jpg", "assets/work/s40R.jpg"], ["assets/work/s41L.jpg", "assets/work/s41R.jpg"], ["assets/work/s42L.jpg", "assets/work/s42R.jpg"], ["assets/work/s43L.jpg", "assets/work/s43R.jpg"], ["assets/work/s44S.jpg", null]];
   }
   pick(k) {
@@ -389,12 +388,12 @@ class Component extends DCLogic {
       pick_resume: (e) => { if (e) e.preventDefault(); this.pick('resume'); }, c_resume: a === 'resume' ? pink : grey,
       pick_cv: (e) => { if (e) e.preventDefault(); this.pick('cv'); }, c_cv: a === 'cv' ? pink : grey,
       pick_awards: (e) => { if (e) e.preventDefault(); this.pick('awards'); }, c_awards: a === 'awards' ? pink : grey,
-      pick_writing: (e) => { if (e) e.preventDefault(); this.pick('writing'); }, c_writing: a === 'writing' ? pink : grey,
       pick_about: (e) => { if (e) e.preventDefault(); this.pick('about'); }, c_about: a === 'about' ? pink : grey
     };
   }
 }
 
+if(matchMedia('(max-width: 899px), (orientation: portrait) and (max-width: 1199px)').matches){var _C=Component;Component=class extends _C{constructor(p){super(p);this.state.active=null;}};}
 __dcMount(document.getElementById('stage'), Component);
 (function(){var mq=matchMedia('(max-width: 899px), (orientation: portrait) and (max-width: 1199px)');
 function fit(){var st=document.getElementById('stage'),f=document.getElementById('frame'),r=document.documentElement.style;

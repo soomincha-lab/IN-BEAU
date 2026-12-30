@@ -53,7 +53,7 @@
   window.DCLogic=function(props){this.props=props||{};this.state={};};
   window.DCLogic.prototype.setState=function(o){Object.assign(this.state,o);window.__dcRender();};
   window.__dcMount=function(root,Comp){
-    var c=new Comp({}),scope=new Scope();
+    var c=new Comp({}),scope=new Scope();window.__dc=c;
     Array.prototype.slice.call(root.childNodes).forEach(function(n){compile(n,scope);});
     var busy=false,again=false;
     window.__dcRender=function(){if(busy){again=true;return;}busy=true;try{do{again=false;vals=c.renderVals();update(scope,vals);}while(again);}finally{busy=false;}};
